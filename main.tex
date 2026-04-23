@@ -1,0 +1,99 @@
+\documentclass[draft]{amsart}
+\usepackage[latin1,utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{mathptmx}
+\usepackage{amssymb,amsmath,amsfonts,amsthm}
+\usepackage{graphicx}
+\usepackage{stmaryrd}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+\usepackage{tikz-cd}
+\usepackage{enumitem}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercice}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Sommaire}
+\renewenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\synctex=1
+% useful commands
+\newcommand{\R}{\ensuremath{\mathbb{R}}}
+\newcommand{\C}{\ensuremath{\mathbb{C}}}
+\newcommand{\K}{\ensuremath{\mathbb{K}}}
+\newcommand{\Q}{\ensuremath{\mathbb{Q}}}
+\newcommand{\N}{\ensuremath{\mathbb{N}}}
+\newcommand{\Z}{\ensuremath{\mathbb{Z}}}
+\newcommand{\usph}[1]{\ensuremath{\mathbb{S}^{#1}}}
+\newcommand{\Aff}{\ensuremath{\text{Aff}}}
+\newcommand{\aff}{\ensuremath{\mathfrak{aff}}}
+\newcommand{\gl}{\ensuremath{\mathfrak{gl}}}
+\newcommand{\GL}{\ensuremath{\text{GL}}}
+\newcommand{\homfunc}[2]{\ensuremath{\text{Hom}\left(#1,#2\right)}}
+\newcommand{\comp}[2]{\ensuremath{\text{H}\left(#1,#2\right)}}
+\newcommand{\homology}[3]{\ensuremath{\text{H}^{#1}\left(#2,#3\right)}}
+\newcommand{\frakg}{\ensuremath{\mathfrak{g}}}
+\newcommand{\pairc}[2]{\ensuremath{\left\langle #1,#2 \right\rangle_+}}
+\newcommand{\paircs}[2]{\ensuremath{\left\langle #1,#2 \right\rangle_-}}
+\newcommand{\pairct}[2]{\ensuremath{\left\langle #1,#2 \right\rangle_\theta}}
+\newcommand{\cbracket}[2]{\ensuremath{\left\llbracket #1,#2 \right\rrbracket_c}}
+\newcommand{\dbracket}[2]{\ensuremath{\left\llbracket #1,#2 \right\rrbracket_d}}
+\newcommand{\lieder}[2]{\ensuremath{\mathcal{L}_#1 #2}}
+\newcommand{\parder}[2]{\ensuremath{\frac{\partial #1}{\partial #2}}}
+\newcommand{\gmet}[2]{\ensuremath{g\left(#1, #2  \right)}}
+\newcommand{\pullg}[2]{\ensuremath{\tilde{g}\left(#1, #2  \right)}}
+\newcommand{\nnet}[2]{\ensuremath{\mathcal{N}\left( #1,#2 \right)}}
+\newcommand{\mnet}[1]{\ensuremath{\mathcal{N}_{W}\left( #1\right)}}
+\newcommand{\lc}{\ensuremath{\nabla^{\text{lc}}}}
+\newcommand{\fnet}{\ensuremath{\mathcal{N}_W}}
+\newcommand{\kldiv}[2]{\ensuremath{\textit{KL}\left( #1,#2 \right)}}
+\newcommand{\gaugecat}{\ensuremath{\mathcal{GC}}}
+\newcommand{\gaugecatu}{\ensuremath{\mathcal{GU}}}
+\newcommand{\Id}{\operatorname{Id}}
+\newcommand{\gprod}{\ensuremath{\circ_\theta}}
+\DeclareMathOperator{\Ima}{Im}
+\DeclareMathOperator{\ad}{ad}
+\DeclareMathOperator{\trace}{\ensuremath{\text{Tr}}}
+\DeclareMathOperator{\ext}{\ensuremath{\text{Ext}}}
+\numberwithin{equation}{section}
+
+% Set page size and margins
+% Replace `letterpaper' with `a4paper' for UK/EU standard size
+\usepackage[letterpaper,top=2cm,bottom=2cm,left=3cm,right=3cm,marginparwidth=1.75cm]{geometry}
+
+% Useful packages
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+\title{TBD}
+\author{Servais Cyr GATSE}
+\author{Stéphane PUECHMOREL}
+\date{08 April 2026}
+
+\begin{document}
+
+\maketitle
+
+\include{introduction}
+\include{gauge}
+\include{doubly_minimal}
+\bibliographystyle{plain}
+\bibliography{main.bib}
+\end{document}
+
+

@@ -1,0 +1,162 @@
+\section{Doubly Minimal Submanifolds of Nearly Sasakian statistical Manifolds}
+Let $(\widetilde{M},\widetilde{\nabla},\widetilde{g})$ be an $(m+p)$-dimensional statistical manifold, and let $M$ be an $m$-dimensional submanifold of $\widetilde{M}$. Let $\iota : M \longrightarrow \widetilde{M}$ be an immersion of a manifold $M$ into a nearly Sasakian statistical manifold
+$(\widetilde{M}, \widetilde{g}, \widetilde{\nabla}, \widetilde{\nabla}^{*})$.\\
+Throughout the sequel, vector fields on $M$ are not identified with their images; we systematically use $\iota_*$.
+The induced metric is defined by
+\begin{equation*}
+g(X,Y)=\widetilde{g}(\iota_*X,\iota_*Y), \quad \forall X,Y \in \Gamma(TM).
+\end{equation*}
+In addition, the immersion $\iota$ satisfies
+\begin{equation*}
+ \widetilde{\varphi} \circ \iota_{*} = \iota_{*} \circ \varphi, \qquad
+\widetilde{\xi} \circ \iota =  \xi.  
+\end{equation*}
+The induced connections are defined by
+\begin{equation}
+g(\nabla_X Y,Z)
+=
+\widetilde{g}(\widetilde{\nabla}_{\iota_*X}\iota_*Y,\iota_*Z),
+\quad g(\nabla^{*}_X Y,Z)=
+\widetilde{g}(\widetilde{\nabla}^{*}_{\iota_*X}\iota_*Y,\iota_*Z),
+\quad \forall \, X,Y,Z \in \Gamma(TM).
+\end{equation}
+
+Hence $(M,g,\nabla,\nabla^{*})$ inherits a dual statistical structure. The tangent bundle decomposition is
+\begin{equation}
+T\widetilde{M}|_{M}=\iota_*(TM)\oplus TM^{\perp}.
+\end{equation}
+
+The Gauss and Weingarten formulas are given by
+
+\begin{equation}
+\widetilde{\nabla}_{\iota_*X}\iota_*Y = \iota_*(\nabla_X Y)+h(X,Y),
+\quad 
+\widetilde{\nabla}_{\iota_*X}\xi= -\iota_*(A_{\xi}X)+D_X\xi,
+\end{equation}
+also
+\begin{equation}
+\widetilde{\nabla}^{*}_{\iota_*X}\iota_*Y=\iota_*(\nabla^{*}_X Y)+h^{*}(X,Y), \quad \widetilde{\nabla}^{*}_{\iota_*X}\xi
+=
+-\iota_*(A^{*}_{\xi}X)+D^{*}_X\xi,
+\qquad \xi \in TM^{\perp}.
+\end{equation}
+Moreover, the following relations between the second fundamental forms and the shape operators hold:
+\begin{equation}
+\widetilde{g}\big(h(X,Y),\xi\big)=g\big(A^{*}_{\xi}X,Y\big), \qquad
+\widetilde{g}\big(h^{*}(X,Y),\xi\big)=g\big(A_{\xi}X,Y\big).
+\end{equation}
+
+For any tangent vector field $X$ and any normal vector fields $\xi$ and $\eta$, the metric compatibility condition is given by
+\begin{equation*}
+X\big(g(\xi,\eta)\big)
+=
+g(D_X \xi,\eta)+g(\xi,D_X^{*}\eta).
+\end{equation*}
+
+Finally, we introduce the symmetric and average structures by
+\begin{equation*}
+h^{0}=\frac{1}{2}(h+h^{*}), \quad
+A^{0}=\frac{1}{2}(A+A^{*}), \quad
+D^{0}=\frac{1}{2}(D+D^{*}).
+\end{equation*}
+
+In the framework of statistical submanifold geometry, the fundamental equations of Gauss, Codazzi, and Ricci describe the interaction between the intrinsic geometry of a submanifold and the geometry of the ambient manifold endowed with a dual connection. These relations were systematically established in the context of information geometry by Vos \cite{Vos1989}. We recall here their precise formulations.
+
+\medskip
+
+\begin{proposition}[\cite{Vos1989}]
+Let $\widetilde{\nabla}$ be a dual connection on $\widetilde{M}$ and $\nabla$ the induced connection on a submanifold $M$. Denote by $\widetilde{R}$ and $R$ the corresponding curvature tensors. Then, for all $X,Y,Z,W \in \Gamma(TM)$, the following relations hold.
+
+\begin{equation}\label{eq:gauss}
+\widetilde{g}\big(\widetilde{R}(X,Y)Z, W\big)
+=
+g\big(R(X,Y)Z, W\big)
++
+\widetilde{g}\big(h(X,Z),h^{*}(Y,W)\big)
+-
+\widetilde{g}\big(h^{*}(X,W),h(Y,Z)\big).
+\end{equation}
+
+\begin{equation}\label{eq:codazzi}
+(\widetilde{R}(X,Y)Z)^{\perp}
+=
+D_{X}h(Y,Z)
+- h(\nabla_{X}Y,Z)
+- h(Y,\nabla_{X}Z)
+-
+D_{Y}h(X,Z)
++ h(\nabla_{Y}X,Z)
++ h(X,\nabla_{Y}Z).
+\end{equation}
+
+\begin{equation}\label{eq:ricci}
+\widetilde{g}\big(\widetilde{R}^{\perp}(X,Y)\xi,\eta\big)
+=
+\widetilde{g}\big(\widetilde{R}(X,Y)\xi,\eta\big)
++
+\widetilde{g}\big([A^{*}_{\xi},A_{\eta}]X,Y\big),
+\end{equation}
+where $D$ denotes the normal connection on $TM^{\perp}$, $\xi,\eta \in \Gamma(TM^{\perp})$, and
+\[
+[A^{*}_{\xi},A_{\eta}] = A^{*}_{\xi}A_{\eta} - A_{\eta}A^{*}_{\xi}.
+\]
+
+\end{proposition}
+
+\medskip
+
+In an analogous way, the corresponding formulas associated with the conjugate dual connection are obtained as follows.
+
+\medskip
+
+\begin{proposition}
+Let $\widetilde{\nabla}^{*}$ be the conjugate dual connection on $\widetilde{M}$ and $\nabla^{*}$ the induced connection on $M$. Denote by $\widetilde{R}^{*}$ and $R^{*}$ their curvature tensors. Then, for all $X,Y,Z,W \in \Gamma(TM)$, we have:
+
+\begin{equation}\label{eq:gauss_star}
+\widetilde{g}\big(\widetilde{R}^{*}(X,Y)Z, W\big)
+=
+g\big(R^{*}(X,Y)Z, W\big)
++
+\widetilde{g}\big(h^{*}(X,Z),h(Y,W)\big)
+-
+\widetilde{g}\big(h(X,W),h^{*}(Y,Z)\big).
+\end{equation}
+
+\begin{equation}\label{eq:codazzi_star}
+(\widetilde{R}^{*}(X,Y)Z)^{\perp}
+=
+D^{*}_{X}h^{*}(Y,Z)
+- h^{*}(\nabla^{*}_{X}Y,Z)
+- h^{*}(Y,\nabla^{*}_{X}Z)
+-
+D^{*}_{Y}h^{*}(X,Z)
++ h^{*}(\nabla^{*}_{Y}X,Z)
++ h^{*}(X,\nabla^{*}_{Y}Z).
+\end{equation}
+
+\begin{equation}\label{eq:ricci_star}
+\widetilde{g}\big(\widetilde{R}^{*\perp}(X,Y)\xi,\eta\big)
+=
+\widetilde{g}\big(\widetilde{R}^{*}(X,Y)\xi,\eta\big)
++
+\widetilde{g}\big([A_{\xi},A^{*}_{\eta}]X,Y\big),
+\end{equation}
+where $D^{*}$ is the normal connection associated with $\nabla^{*}$ and
+\[
+[A_{\xi},A^{*}_{\eta}] = A_{\xi}A^{*}_{\eta} - A^{*}_{\eta}A_{\xi}.
+\]
+
+\end{proposition}
+
+
+
+
+
+We define the mean curvature vectors corresponding to $\nabla$, $\nabla^{\ast}$, and $\nabla^{0}$ respectively as
+\begin{equation}
+H=\frac{1}{m}\mathrm{tr}(h), \quad H^{\ast}=\frac{1}{m}\mathrm{tr}(h^{\ast}), \quad H^{0}=\frac{1}{2}(H+H^{\ast}).
+\end{equation}
+\begin{definition}
+Let $(M,\nabla,g)$ be a statistical submanifold of $(\widetilde{M},\widetilde{\nabla},\widetilde{g})$. Then $M$ is called \emph{doubly totally geodesic} if $h=h^{*}=0$, \emph{doubly totally umbilical} if $h=g\otimes H$ and $h^{*}=g\otimes H^{*}$, and \emph{doubly minimal} if $H=H^{*}=0$. It is said to be \emph{totally geodesic with respect to the average connection} if $h^{0}=0$.
+\end{definition}
+

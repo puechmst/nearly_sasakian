@@ -1,0 +1,124 @@
+\section{The gauge equation for nearly Sasakian and nearly Kähler manifolds}
+Through this section, $M$ is a smooth manifold and $\Gamma$ is the sheaf of local sections of $TM.$ For $E$ a vector bundle on $M,$ the space of
+$E$-valued differential forms of degree $p \in \N$ will be denoted by $\Omega\left( M,E \right).$
+An affine (or Koszul) connection on $TM$ is a mapping:
+\begin{equation*}
+    \begin{tikzcd}
+        \nabla \colon \Omega^0(M;TM) = \Gamma(TM) \longrightarrow \Omega^1\left( M;TM \right)
+    \end{tikzcd}
+\end{equation*}
+such that, for any $f \in C^\infty(M)$ and any $X,Y \in \Gamma(TM):$
+\begin{equation*}
+    \nabla_X (f Y) = X(f) Y + f \nabla_X Y.
+\end{equation*}
+\begin{notation}
+If $\nabla$ is an affine connection, the image of $X \in \Gamma \left( TM \right)$ is usually denoted by $\nabla_X$ and its action on $Y \in \Gamma \left( TM \right)$ by $\nabla_X Y.$
+\end{notation}
+The torsion of $\nabla$ is:
+\begin{equation*}
+    T^\nabla \colon (X,Y) \in TM^2 \longmapsto \nabla_X Y - \nabla_Y X-[X,Y].
+\end{equation*}
+and the curvature of $\nabla$ is:
+\begin{equation*}
+    R^\nabla \colon (X,Y,Z) \in TM^3 \longmapsto \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{[X,Y]} Z.
+\end{equation*}
+\begin{definition}
+\label{def:gauge_structure}
+A gauge structure is a couple $\left( M, \nabla \right),$ where $M$ is a smooth manifold and $\nabla$ an affine connection on $TM.$
+\end{definition}
+
+\begin{definition}
+\label{prop:gauge_category}
+The category $\mathbf{Gau}$ has objects the gauge structures and as morphisms the commutative diagrams:
+\begin{equation*}
+    \begin{tikzcd}
+        \Gamma\left( TM \right) \ar[r,"\nabla^1"] \ar[d,"\theta"] & \Gamma \left( TM^* \otimes TM \right) \ar[d,"\Id \otimes \theta"] \\
+        \Gamma\left( TN \right) \ar[r,"\theta^* \nabla^2"] & \Gamma\left( TM^* \otimes TN \right)
+    \end{tikzcd}
+\end{equation*}
+where $\theta$ is a vector bundle morphism and the pullback $\theta^* \nabla^2$ is defined by:
+\[
+\left(\theta^* \nabla^2 \right)_Y X = \nabla^2_{df Y} \theta X.
+\]
+\end{definition}
+When $M=N$ and $f=\Id,$ a morphism between gauge structures $\left( M, \nabla^1\right)$ and $\left( M, \nabla^2\right)$ is characterized by the so-called gauge equation:
+\begin{equation}
+    \label{eq:gage_eq}
+    \nabla^2_X \theta Y = \theta \nabla^1_X Y, \, X,Y \in \Gamma\left( TM \right).
+\end{equation}
+\begin{proposition}
+\label{prop:gauge_almost_contact}
+Let $\left(\phi,\xi,\eta,g\right)$ be an almost contact metric structure on $M.$ There exists an affine connection $\nabla$ such that:
+\begin{equation*}
+    \nabla^\star \phi = \phi \nabla.
+\end{equation*}
+Furthermore, for any $X \in \Gamma \left( TM \right):$
+\begin{equation*}
+    \nabla_X \xi = 0.
+\end{equation*}
+\end{proposition}
+\begin{proof}
+A more general result can be found in \cite{gnandi2022}. A simpler proof is given here.
+The structure group of $M$ is reducible to $\text{Sp}(n,\R) \times \R,$ hence there exists a connection $\nabla$ such that $\nabla \Omega = 0, \, \nabla \eta = 0.$ It can be chosen so that its torsion vanishes \cite{bieliavsky2006}.
+Since $\Omega(X,Y) = g\left( \phi X, Y\right), $ it comes, for any
+$X,Y,Z \in \Gamma\left( TM \right)$:
+\begin{equation*}
+\begin{split}
+    0 & = \left(\nabla_Z \Omega\right)(X,Y) = Z \left( g\left(\phi X, Y \right)
+    \right) - g\left( \phi \nabla_Z X, Y \right) - g\left( \phi X , \nabla_Z Y \right) \\
+    & = g\left(\nabla^*_Z \phi X, Y\right) + g\left(\phi X, \nabla_Z Y  \right)  - g\left( \phi \nabla_Z X, Y \right) - g\left( \phi X , \nabla_Z Y \right)\\
+    & = g\left(\nabla^*_Z \phi X - \phi \nabla_Z X, Y \right).
+    \end{split}
+\end{equation*}
+Thus:
+\[
+\nabla^*_Z \phi X - \phi \nabla_Z X= 0, \quad X,Z \in \Gamma \left(TM \right).
+\]
+Finally:
+\begin{equation*}
+    0 = \left(\nabla_X \eta \right) \xi = X \left( \eta(\xi) \right)
+    - \eta \left( \nabla_X \xi \right), X \in \Gamma \left( TM \right),
+\end{equation*}
+hence $\eta \left( \nabla_X \xi \right) = 0,$ which implies that $ \nabla_X \xi \in \Ima \phi.$ On the other hand, the gauge equation:
+\[
+\nabla^*_X \phi \xi = \phi \nabla_X \xi
+\]
+implies $\nabla_X \xi \in \ker \phi,$ thus $\nabla_X \xi = 0.$
+\end{proof}
+\begin{proposition}
+\label{prop:nabla_phi_diff}
+For any $X,Y \in \Gamma \left( TM \right)$:
+\begin{equation*}
+    \begin{split}
+        & \left(\nabla_X \phi\right) Y = D\left( X, \phi Y\right) \\
+        & \left(\nabla_X^* \phi\right) Y = \phi D\left( X, Y\right)
+    \end{split}
+\end{equation*}
+\end{proposition}
+\begin{proof}
+Straightforward from the gauge equation.
+\end{proof}
+\begin{proposition}
+    \label{prop:contact_metric_d_tensor}
+    For any $X,Y,Z \in \Gamma\left(TM  \right)$:
+    \[
+    g\left( X, D\left( Z, Y \right) \right) = g\left( \phi X, D\left( Z, \phi Y \right) \right).
+    \]
+\end{proposition}
+ \begin{proof}
+ 
+ \end{proof}
+Let $\nabla^g$ be the Levi-Civita connection associated to $g.$ It is well known that:
+\[
+\nabla^q = \frac{1}{2} \left( \nabla + \nabla^* \right),
+\]
+thus, by proposition \ref{prop:nabla_phi_diff}:
+\[
+\left(\nabla_X^q \phi \right)Y =
+\frac{1}{2} \left( D\left(X, \phi Y\right) + \phi D\left(X,Y \right)\right).
+\]
+For a nearly Sasakian manifold, we thus have:
+\begin{equation}
+    \label{eq:_gauge_nearly_sasakian}
+    \phi D\left(X,Y\right) + \frac{1}{2} \left( D\left(X, \phi Y\right) +  D\left(\phi X,Y \right)\right) = 2 g(X, Y)\, \xi - \eta(X) Y - \eta(Y) X.
+\end{equation}
