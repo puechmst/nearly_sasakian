@@ -85,6 +85,7 @@ hence $\eta \left( \nabla_X \xi \right) = 0,$ which implies that $ \nabla_X \xi 
 \]
 implies $\nabla_X \xi \in \ker \phi,$ thus $\nabla_X \xi = 0.$
 \end{proof}
+From now, it is assumed that an almost contact metric structure $\left(\phi,\xi,\eta,g\right)$ has been fixed.
 \begin{proposition}
 \label{prop:nabla_phi_diff}
 For any $X,Y \in \Gamma \left( TM \right)$:
@@ -106,8 +107,43 @@ Straightforward from the gauge equation.
     \]
 \end{proposition}
  \begin{proof}
- 
+Let $X,Y,Z \in \Gamma \left( TM \right)$. By definition of dual connections and applying the gauge equation:
+\[
+\begin{split}
+Z g\left( \phi X,  \phi Y \right) &= g\left( \nabla^*_Z \phi X, \phi Y \right) + g \left(  \phi X, \nabla_Z Y \right) \\
+& = g\left( \phi \nabla_Z X, \phi Y \right) + g\left( \phi X, \nabla_Z Y \right).
+\end{split}
+\]
+On the other hand:
+\[
+\begin{split}
+Z \left( g\left( X, Y \right)  - \eta(X)\eta(Y)\right) & = g\left( \nabla_Z X, Y \right) + g\left( X, \nabla^*_Z Y \right)
+-\left( \nabla_Z \eta \right)(X)\eta(Y) -  \eta\left( \nabla_Z X \right)\eta(Y) \\ 
+&- \left( \nabla_Z \eta \right)(Y)\eta(X) -  \eta\left( \nabla_Z Y \right)\eta(X) \\
+& =  g\left( \nabla_Z X, Y \right) + g\left( X, \nabla^*_Z Y \right)-  \eta\left( \nabla_Z X \right)\eta(Y)-  \eta\left( \nabla_Z Y \right)\eta(X) .
+\end{split}
+\]
+Since:
+\[
+g\left( \phi X,  \phi Y \right) = g\left( X, Y \right)  - \eta(X)\eta(Y),
+\]
+it comes:
+\[
+\begin{split}
+    g\left(  \phi X, \nabla_Z Y\right) &= g\left( X, \nabla_Z^* Y \right) - \eta(X)\eta(\nabla_Z Y) \\
+    & =g\left( X, \nabla_Z Y \right) - \eta(X)\eta(\nabla_Z Y) - g\left( X, D\left( Z,Y \right) \right) \\
+    & = g\left( \phi X, \phi \nabla_Z Y \right) - g\left( X, D\left( Z,Y \right) \right).
+\end{split}
+\]
+Finally:
+\[
+\begin{split}
+    g\left( X, D\left( Z,Y \right) \right) &= g\left( \phi X, \nabla_Z  \phi Y - \phi \nabla_Z Y \right) \\
+    & = g\left( \phi X, \left( \nabla_Z \phi \right) Y \right) = g\left( \phi X, D\left( Z, \phi Y \right) \right).
+\end{split}
+\]
  \end{proof}
+
 Let $\nabla^g$ be the Levi-Civita connection associated to $g.$ It is well known that:
 \[
 \nabla^q = \frac{1}{2} \left( \nabla + \nabla^* \right),
