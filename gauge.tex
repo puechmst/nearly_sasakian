@@ -52,14 +52,10 @@ Let $\left(\phi,\xi,\eta,g\right)$ be an almost contact metric structure on $M.$
 \begin{equation*}
     \nabla^\star \phi = \phi \nabla.
 \end{equation*}
-Furthermore, for any $X \in \Gamma \left( TM \right):$
-\begin{equation*}
-    \nabla_X \xi = 0.
-\end{equation*}
 \end{proposition}
 \begin{proof}
 A more general result can be found in \cite{gnandi2022}. A simpler proof is given here.
-The structure group of $M$ is reducible to $\text{Sp}(n,\R) \times \R,$ hence there exists a connection $\nabla$ such that $\nabla \Omega = 0, \, \nabla \eta = 0.$ It can be chosen so that its torsion vanishes \cite{bieliavsky2006}.
+The structure group of $M$ is reducible to $U(n) \times 1,$ hence there exists a connection $\nabla$ such that $\nabla \Omega = 0, \, \nabla \xi = 0.$ 
 Since $\Omega(X,Y) = g\left( \phi X, Y\right), $ it comes, for any
 $X,Y,Z \in \Gamma\left( TM \right)$:
 \begin{equation*}
@@ -74,18 +70,38 @@ Thus:
 \[
 \nabla^*_Z \phi X - \phi \nabla_Z X= 0, \quad X,Z \in \Gamma \left(TM \right).
 \]
-Finally:
-\begin{equation*}
-    0 = \left(\nabla_X \eta \right) \xi = X \left( \eta(\xi) \right)
-    - \eta \left( \nabla_X \xi \right), X \in \Gamma \left( TM \right),
-\end{equation*}
-hence $\eta \left( \nabla_X \xi \right) = 0,$ which implies that $ \nabla_X \xi \in \Ima \phi.$ On the other hand, the gauge equation:
-\[
-\nabla^*_X \phi \xi = \phi \nabla_X \xi
-\]
-implies $\nabla_X \xi \in \ker \phi,$ thus $\nabla_X \xi = 0.$
 \end{proof}
-From now, it is assumed that an almost contact metric structure $\left(\phi,\xi,\eta,g\right)$ has been fixed.
+\begin{remark}
+    The connection $\nabla$ defined that way is not unique. 
+\end{remark}
+\begin{remark}
+Since, $\eta(\xi) = 1,$ it comes,for all $X:$
+\[
+    X\left(\eta(\xi)\right) = 0 = \nabla_X(\eta)(\xi) + \eta\left(\nabla_X \xi \right)  = \nabla_X(\eta)(\xi).
+    \]
+    This property can be used instead of $\nabla \xi = 0$ for defining $\nabla.$
+\end{remark}
+
+From now, it is assumed that an almost contact metric structure $\left(\phi,\xi,\eta,g\right)$ has been fixed 
+and $\nabla$ is an affine connection constructed by proposition \ref{prop:gauge_almost_contact}.
+\begin{proposition}
+    \label{prop:nabla_eta}
+    For any $X,Y \in \Gamma \left(TM\right):$
+    \[
+    \left(\nabla_X \eta\right) Y = g\left(\nabla^*_X \xi,Y\right). 
+    \]
+\end{proposition}
+\begin{proof}
+By direct computation:
+\begin{equation*}
+    \begin{split}
+     \left(\nabla_X \eta\right) Y & = X g\left(\xi,Y\right) - g \left(\xi, \nabla_X Y \right) \\
+     &= g\left(\nabla^*_X \xi,Y\right) +  g \left(\xi, \nabla_X Y \right) - g \left(\xi, \nabla_X Y \right) \\
+     &= g\left(\nabla^*_X \xi,Y\right)
+    \end{split}
+\end{equation*}
+\end{proof}
+
 \begin{proposition}
 \label{prop:nabla_phi_diff}
 For any $X,Y \in \Gamma \left( TM \right)$:
@@ -100,61 +116,107 @@ For any $X,Y \in \Gamma \left( TM \right)$:
 Straightforward from the gauge equation.
 \end{proof}
 \begin{proposition}
+    \label{prop:nabla_g_tilde}
+   Let $\tilde{g}$ be the pseudo Riemannian metric defined by:
+   \[
+   \tilde{g}(X,Y) = g\left( \phi X, \phi Y\right).
+   \]
+   Then, for any $X,Y,Z \in \Gamma\left( TM \right):$
+   \[
+   \left(\nabla_Z \tilde{g}\right)(X,Y) = -g\left(X, \phi \left( \nabla_Z \phi \right)Y\right).
+   \]
+\end{proposition}
+\begin{proof}
+\begin{equation*}
+    \begin{split}
+        \left(\nabla_Z\tilde{g}\right)(X,Y) & = g\left(\nabla^*_Z \phi X, \phi Y\right) +
+        g\left(\phi X, \nabla_Z \phi Y\right) - g\left(\phi \nabla_Z X, \phi Y\right)
+        - g\left(\phi X, \phi \nabla_Z Y\right) \\
+        & =  g\left(\phi X, \left( \nabla_Z \phi \right)Y\right) = -g\left(X, \phi \left( \nabla_Z \phi \right)Y\right).
+    \end{split}
+\end{equation*}
+\end{proof}
+\begin{corollary}
+    If $\phi$ is $\nabla$-invariant, then $\nabla$ is the Levi-Civita connection for $\tilde{g}$ on 
+    $\ker \eta.$ It is unique and $\nabla=\nabla^*$ on $\ker \eta.$
+\end{corollary}
+
+
+\begin{proposition}
     \label{prop:contact_metric_d_tensor}
     For any $X,Y,Z \in \Gamma\left(TM  \right)$:
     \[
-    g\left( X, D\left( Z, Y \right) \right) = g\left( \phi X, D\left( Z, \phi Y \right) \right).
+    g\left( X, D\left( Z, Y \right) \right) = g\left( X, \phi D\left( Z, \phi Y \right) \right).
     \]
 \end{proposition}
  \begin{proof}
-Let $X,Y,Z \in \Gamma \left( TM \right)$. By definition of dual connections and applying the gauge equation:
-\[
-\begin{split}
-Z g\left( \phi X,  \phi Y \right) &= g\left( \nabla^*_Z \phi X, \phi Y \right) + g \left(  \phi X, \nabla_Z Y \right) \\
-& = g\left( \phi \nabla_Z X, \phi Y \right) + g\left( \phi X, \nabla_Z Y \right).
-\end{split}
-\]
-On the other hand:
-\[
-\begin{split}
-Z \left( g\left( X, Y \right)  - \eta(X)\eta(Y)\right) & = g\left( \nabla_Z X, Y \right) + g\left( X, \nabla^*_Z Y \right)
--\left( \nabla_Z \eta \right)(X)\eta(Y) -  \eta\left( \nabla_Z X \right)\eta(Y) \\ 
-&- \left( \nabla_Z \eta \right)(Y)\eta(X) -  \eta\left( \nabla_Z Y \right)\eta(X) \\
-& =  g\left( \nabla_Z X, Y \right) + g\left( X, \nabla^*_Z Y \right)-  \eta\left( \nabla_Z X \right)\eta(Y)-  \eta\left( \nabla_Z Y \right)\eta(X) .
-\end{split}
-\]
-Since:
-\[
-g\left( \phi X,  \phi Y \right) = g\left( X, Y \right)  - \eta(X)\eta(Y),
-\]
-it comes:
-\[
-\begin{split}
-    g\left(  \phi X, \nabla_Z Y\right) &= g\left( X, \nabla_Z^* Y \right) - \eta(X)\eta(\nabla_Z Y) \\
-    & =g\left( X, \nabla_Z Y \right) - \eta(X)\eta(\nabla_Z Y) - g\left( X, D\left( Z,Y \right) \right) \\
-    & = g\left( \phi X, \phi \nabla_Z Y \right) - g\left( X, D\left( Z,Y \right) \right).
-\end{split}
-\]
-Finally:
-\[
-\begin{split}
-    g\left( X, D\left( Z,Y \right) \right) &= g\left( \phi X, \nabla_Z  \phi Y - \phi \nabla_Z Y \right) \\
-    & = g\left( \phi X, \left( \nabla_Z \phi \right) Y \right) = g\left( \phi X, D\left( Z, \phi Y \right) \right).
-\end{split}
-\]
+Let $X,Y,Z \in \Gamma \left( TM \right)$. 
+A straightforward computation yields the well-known relation:
+\begin{equation*}
+    \left(\nabla_Z g\right)(X,Y) = -g \left( X, D(Y,Z) \right).
+\end{equation*}
+Then, using proposition \ref{prop:nabla_g_tilde}:
+\begin{equation*}
+    -g\left(X, D(Z,Y)\right) = - g\left(X, \phi \left( \nabla_Z \phi \right)Y\right) 
+    + \left(\nabla_Z \eta \right)(X)\eta(Y) + \left(\nabla_Z \eta \right)(Y)\eta(X) = - g\left(X, \phi \left( \nabla_Z \phi \right)Y\right).
+\end{equation*}
  \end{proof}
 
 Let $\nabla^g$ be the Levi-Civita connection associated to $g.$ It is well known that:
 \[
-\nabla^q = \frac{1}{2} \left( \nabla + \nabla^* \right),
+\nabla^g = \frac{1}{2} \left( \nabla + \nabla^* \right),
 \]
 thus, by proposition \ref{prop:nabla_phi_diff}:
 \[
-\left(\nabla_X^q \phi \right)Y =
+\left(\nabla_X^g \phi \right)Y =
 \frac{1}{2} \left( D\left(X, \phi Y\right) + \phi D\left(X,Y \right)\right).
 \]
 For a nearly Sasakian manifold, we thus have:
 \begin{equation}
-    \label{eq:_gauge_nearly_sasakian}
-    \phi D\left(X,Y\right) + \frac{1}{2} \left( D\left(X, \phi Y\right) +  D\left(\phi X,Y \right)\right) = 2 g(X, Y)\, \xi - \eta(X) Y - \eta(Y) X.
+    \label{eq:gauge_nearly_sasakian}
+\frac{1}{2} \left( 
+D\left( X, \phi X\right) + \phi D \left( X,X\right) \right) = 
+g\left(X,X \right) \xi - \eta(X) X.
 \end{equation}
+Taking $X = \xi$ in equation \ref{eq:gauge_nearly_sasakian} yields $\phi D \left( \xi, \xi \right) = 0,$ hence $D\left(\xi, \xi \right) = \lambda \xi.$
+\begin{proposition}
+    \label{prop:torsion_nijenhuis}
+    For $X,Y \in \Gamma \left(TM \right):$
+    \[
+    \phi D \left( Y, \phi X \right)-\phi D\left( X, \phi Y \right)
+     = T^{\nabla^*}(\phi X, \phi Y) + N_\phi(X,Y),
+    \]
+    where $T^{\nabla^*}$ is the torsion of $\nabla^*$ and $N_\phi$ is the Nijenhuis tensor of $\phi.$
+\end{proposition}
+\begin{proof}
+Let $X,Y \vf:$
+\begin{equation*}
+    \begin{split}
+    T^{\nabla^*}\left(\phi X, \phi Y\right) & = \nabla^*_{\phi X}\phi Y -\nabla^*_{\phi Y}\phi X - \left[ \phi X, \phi Y \right] \\
+    & = \phi \left( \nabla_{\phi X} Y - \nabla_{\phi Y} X \right) -\left[ \phi X, \phi Y \right] =
+    \phi \left(\nabla_Y \phi X + \left[ \phi X, Y \right] - \nabla_X \phi Y - 
+    \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right].
+    \end{split}
+\end{equation*}
+Introducing the difference tensor $D$ allows to use again the gauge equation:
+\begin{equation*}
+    \begin{split}
+        T^{\nabla^*}\left(\phi X, \phi Y\right) & = 
+         \phi \left(\nabla^*_Y \phi X + D \left(Y, \phi X \right) + \left[ \phi X, Y \right] - \nabla^*_X \phi Y - D\left( X, \phi Y \right)
+         - \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right] \\
+         & = \phi \left(\phi \nabla_Y  X + D \left(Y, \phi X \right) + \left[ \phi X, Y \right] - \phi \nabla_X Y - D\left( X, \phi Y \right)
+         - \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right] \\
+         & =  \phi \left(-\phi [X,Y] + D \left(Y, \phi X \right) + \left[ \phi X, Y \right]  - D\left( X, \phi Y \right)
+         - \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right] \\
+         & = -\phi^2 [X,Y] + \phi [Y, \phi X] - \phi [X, \phi Y] - \left[ \phi X, \phi Y \right] -\phi D\left( X, \phi Y \right) + \phi  D \left(Y, \phi X \right) \\
+         &= -N_\phi(X,Y) -\phi D\left( X, \phi Y \right) + \phi  D \left(Y, \phi X \right).
+    \end{split}
+\end{equation*}
+\end{proof}
+\begin{remark}
+    If the torsion $T^{\nabla^*}$ vanishes on $\ker \eta,$ then:
+    \[
+    \phi D\left( X, \phi Y \right) - \phi  D \left(Y, \phi X \right) =
+    N_\phi(X,Y).
+    \]
+\end{remark}
