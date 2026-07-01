@@ -1,6 +1,6 @@
 \section{Doubly Minimal Submanifolds of Nearly Sasakian statistical Manifolds}
 Let $(\widetilde{M},\widetilde{\nabla},\widetilde{g})$ be an $(m+p)$-dimensional statistical manifold, and let $M$ be an $m$-dimensional submanifold of $\widetilde{M}$. Let $\iota : M \longrightarrow \widetilde{M}$ be an immersion of a manifold $M$ into a nearly Sasakian statistical manifold
-$(\widetilde{M}, \widetilde{g}, \widetilde{\nabla}, \widetilde{\nabla}^{*}, \widetilde{\varphi}, \widetilde{\xi})$.\\
+$(\widetilde{M}, \widetilde{g}, \widetilde{\nabla}, \widetilde{\nabla}^{\ast}, \widetilde{\varphi}, \widetilde{\xi}, \widetilde{\eta})$.\\
 Throughout the sequel, we identify $M$ with its image under $\iota$ and omit $\iota$, $\iota_*$ and $\iota^*$.
 The induced metric is defined by
 \begin{equation}\label{iotavarphi}
@@ -35,29 +35,25 @@ The Gauss and Weingarten formulas are given by
 \end{equation}
 also
 \begin{equation}\label{Gauss and Weingarten1}
-\widetilde{\nabla}^{*}_{X}\iota_*Y=\iota_*(\nabla^{*}_X Y)+B^{*}(X,Y), \quad \widetilde{\nabla}^{*}_{X}\xi
-=
--\iota_*(A^{*}_{\xi}X)+\nabla^{\perp *}_X\xi,
-\quad \xi \in TM^{\perp}.
+\widetilde{\nabla}^{\ast}_{X}\iota_{\ast}Y=\iota_{\ast}(\nabla^{\ast}_{X} Y)+B^{\ast}(X,Y), \quad \widetilde{\nabla}^{\ast}_{X}\xi=-\iota_{\ast}(A^{\ast}_{\xi}X)+\nabla^{\perp \ast}_X\xi,\quad \xi \in TM^{\perp}.
 \end{equation}
 Moreover, the following relations between the second fundamental forms and the shape operators hold:
 \begin{equation}
-\widetilde{g}\big(B(X,Y),\xi\big)=\widetilde{g}\big(A^{*}_{\xi}X,Y\big), \qquad
-\widetilde{g}\big(B^{*}(X,Y),\xi\big)=\widetilde{g}\big(A_{\xi}X,Y\big).
+\widetilde{g}\big(B(X,Y),\xi\big)=\widetilde{g}\big(A^{\ast}_{\xi}X,Y\big), \qquad
+\widetilde{g}\big(B^{\ast}(X,Y),\xi\big)=\widetilde{g}\big(A_{\xi}X,Y\big).
 \end{equation}
 
 For any tangent vector field $X$ and any normal vector fields $\xi$ and $\eta$, the metric compatibility condition is given by
 \begin{equation*}
-X\big(g(\xi,\eta)\big)
-=
-g(\nabla^{\perp}_X \xi,\eta)+g(\xi,\nabla^{\perp *}_X\eta).
+X\big(g(\xi,\eta)\big)=
+g(\nabla^{\perp}_X \xi,\eta)+g(\xi,\nabla^{\perp \ast}_X\eta).
 \end{equation*}
 
 Finally, we introduce the symmetric and average structures by
 \begin{equation*}
-B^{0}=\frac{1}{2}(B+B^{*}), \quad
-A^{0}=\frac{1}{2}(A+A^{*}), \quad
-\nabla^{\perp 0}=\frac{1}{2}(\nabla^{\perp}+\nabla^{\perp *}).
+B^{g}=\frac{1}{2}(B+B^{\ast}), \quad
+A^{g}=\frac{1}{2}(A+A^{\ast}), \quad
+\nabla^{\perp g}=\frac{1}{2}(\nabla^{\perp}+\nabla^{\perp \ast}).
 \end{equation*}
 
 In the framework of statistical submanifold geometry, the fundamental equations of Gauss, Codazzi, and Ricci describe the interaction between the intrinsic geometry of a submanifold and the geometry of the ambient manifold endowed with a dual connection. These relations were systematically established in the context of information geometry by Vos \cite{Vos1989}. We recall here their precise formulations.
@@ -98,7 +94,7 @@ g\big(R(X,Y)Z, W\big)
 \end{equation}
 where $\nabla^{\perp}$ denotes the normal connection on $TM^{\perp}$, $\xi,\eta \in \Gamma(TM^{\perp})$, and
 \[
-[A^{*}_{\xi},A_{\eta}] = A^{*}_{\xi}A_{\eta} - A_{\eta}A^{*}_{\xi}.
+[A^{\ast}_{\xi},A_{\eta}] = A^{\ast}_{\xi}A_{\eta} - A_{\eta}A^{\ast}_{\xi}.
 \]
 
 \end{proposition}
@@ -110,51 +106,35 @@ In an analogous way, the corresponding formulas associated with the conjugate du
 \medskip
 
 \begin{proposition}
-Let $\widetilde{\nabla}^{*}$ be the conjugate dual connection on $\widetilde{M}$ and $\nabla^{*}$ the induced connection on $M$. Denote by $\widetilde{R}^{*}$ and $R^{*}$ their curvature tensors. Then, for all $X,Y,Z,W \in \Gamma(TM)$, we have:
+Let $\widetilde{\nabla}^{\ast}$ be the conjugate dual connection on $\widetilde{M}$ and $\nabla^{\ast}$ the induced connection on $M$. Denote by $\widetilde{R}^{\ast}$ and $R^{\ast}$ their curvature tensors. Then, for all $X,Y,Z,W \in \Gamma(TM)$, we have
 
 \begin{equation}\label{eq:gauss_star}
-\widetilde{g}\big(\widetilde{R}^{*}(X,Y)Z, W\big)
-=
-g\big(R^{*}(X,Y)Z, W\big)
-+
-\widetilde{g}\big(B^{*}(X,Z),B(Y,W)\big)
--
-\widetilde{g}\big(B(X,W),B^{*}(Y,Z)\big).
+\widetilde{g}\big(\widetilde{R}^{\ast}(X,Y)Z, W\big)
+=g\big(R^{\ast}(X,Y)Z, W\big)+\widetilde{g}\big(B^{\ast}(X,Z),B(Y,W)\big)
+-\widetilde{g}\big(B(X,W),B^{\ast}(Y,Z)\big).
 \end{equation}
 
 \begin{equation}\label{eq:codazzi_star}
-(\widetilde{R}^{*}(X,Y)Z)^{\perp}
-=
-\nabla^{\perp *}_{X}B^{*}(Y,Z)
-- B^{*}(\nabla^{*}_{X}Y,Z)
-- B^{*}(Y,\nabla^{*}_{X}Z)
--
-\nabla^{\perp *}_{Y}B^{*}(X,Z)
-+ B^{*}(\nabla^{*}_{Y}X,Z)
-+ B^{*}(X,\nabla^{*}_{Y}Z).
+(\widetilde{R}^{\ast}(X,Y)Z)^{\perp}=\nabla^{\perp \ast}_{X}B^{\ast}(Y,Z)
+- B^{\ast}(\nabla^{\ast}_{X}Y,Z)- B^{\ast}(Y,\nabla^{\ast}_{X}Z)
+-\nabla^{\perp \ast}_{Y}B^{\ast}(X,Z)+ B^{\ast}(\nabla^{\ast}_{Y}X,Z)
++ B^{\ast}(X,\nabla^{*}_{Y}Z).
 \end{equation}
 
 \begin{equation}\label{eq:ricci_star}
-\widetilde{g}\big(\widetilde{R}^{*\perp}(X,Y)\xi,\eta\big)
-=
-\widetilde{g}\big(\widetilde{R}^{*}(X,Y)\xi,\eta\big)
-+
-\widetilde{g}\big([A_{\xi},A^{*}_{\eta}]X,Y\big),
+\widetilde{g}\big(\widetilde{R}^{\ast \perp}(X,Y)\xi,\eta\big)
+=\widetilde{g}\big(\widetilde{R}^{\ast}(X,Y)\xi,\eta\big)
++\widetilde{g}\big([A_{\xi},A^{\ast}_{\eta}]X,Y\big),
 \end{equation}
-where $\nabla^{\perp *}$ is the normal connection associated with $\nabla^{*}$ and
-\[
-[A_{\xi},A^{*}_{\eta}] = A_{\xi}A^{*}_{\eta} - A^{*}_{\eta}A_{\xi}.
-\]
-
+where $\nabla^{\perp \ast}$ is the normal connection associated with $\nabla^{\ast}$ and
+\begin{equation*}
+[A_{\xi},A^{\ast}_{\eta}] = A_{\xi}A^{\ast}_{\eta} - A^{\ast}_{\eta}A_{\xi}.  
+\end{equation*}
 \end{proposition}
 
-
-
-
-
-We define the mean curvature vectors corresponding to $\nabla$, $\nabla^{\ast}$, and $\nabla^{0}$ respectively as
+We define the mean curvature vectors corresponding to $\nabla$, $\nabla^{\ast}$, and $\nabla^{g}$ respectively as
 \begin{equation}
-H=\frac{1}{m}\mathrm{tr}(B), \quad H^{\ast}=\frac{1}{m}\mathrm{tr}(B^{\ast}), \quad H^{0}=\frac{1}{2}(H+H^{\ast}).
+H=\frac{1}{m}\mathrm{tr}(B), \quad H^{\ast}=\frac{1}{m}\mathrm{tr}(B^{\ast}), \quad H^{g}=\frac{1}{2}(H+H^{\ast}).
 \end{equation}
 \begin{example}
 In view of Example \ref{examplefundamental}, we consider the ambient manifold 
@@ -167,13 +147,13 @@ M_{1} = \mathrm{span}\{e_{1}, e_{2}, \xi\},
 M_{2} = \mathrm{span}\{e_{4}, e_{5}, \xi\}.
 \end{equation*}
 Both submanifolds are integrable and invariant under the structure tensor $\varphi$. 
-Moreover, they are totally geodesic with respect to both dual connections $\nabla$ and $\nabla^{*}$, hence satisfy $B = 0 = B^{*} $.
+Moreover, they are totally geodesic with respect to both dual connections $\nabla$ and $\nabla^{*}$, hence satisfy $B = 0 = B^{\ast} $.
 
 Consequently, they are doubly totally geodesic and, in particular, doubly minimal. 
 Furthermore, the compatibility relation
-\[
-B(X,\varphi Y) = \widetilde{\varphi} B^{*}(X,Y)
-\]
+\begin{equation*}
+B(X,\varphi Y) = \widetilde{\varphi} B^{\ast}(X,Y)  
+\end{equation*}
 holds trivially for all $X,Y \in \Gamma(TM)$.
 \end{example}
 This example shows that invariant submanifolds of a nearly Sasakian statistical manifold 
@@ -183,27 +163,27 @@ conditions characterizing such rigidity phenomena in the statistical setting.
 
 We now recall the relevant notions of doubly totally geodesic, doubly totally umbilical, and doubly minimal submanifolds in the framework of statistical geometry.
 \begin{definition}
-Let $(M,\nabla,g)$ be a statistical submanifold of $(\widetilde{M},\widetilde{\nabla},\widetilde{g})$. Then $M$ is called \emph{doubly totally geodesic} if $B=B^{*}=0$, \emph{doubly totally umbilical} if $B=g\otimes H$ and $B^{*}=g\otimes H^{*}$, and \emph{doubly minimal} if $H=H^{*}=0$. It is said to be \emph{totally geodesic with respect to the average connection} if $B^{0}=0$.
+Let $(M,\nabla,g)$ be a statistical submanifold of $(\widetilde{M},\widetilde{\nabla},\widetilde{g})$. Then $M$ is called doubly totally geodesic if $B=B^{\ast}=0$, doubly totally umbilical if $B=g\otimes H$ and $B^{*}=g\otimes H^{*}$, and \emph{doubly minimal} if $H=H^{\ast}=0$. It is said to be totally geodesic with respect to the average connection if $B^{g}=0$.
 \end{definition}
 
 Let $(\widetilde{M}, \widetilde{\nabla}, \widetilde{g}, \widetilde{\varphi}, \widetilde{\xi})$ be a nearly Sasakian statistical manifold. By definition, 
-$(\widetilde{M}, \widetilde{\nabla} = \widetilde{\nabla}^{0} + \widetilde{K}, \widetilde{g})$ 
+$(\widetilde{M}, \widetilde{\nabla} = \widetilde{\nabla}^{g} + \widetilde{K}, \widetilde{g})$ 
 is a statistical manifold endowed with a nearly Sasakian structure 
 $(\widetilde{g}, \widetilde{\varphi}, \widetilde{\xi})$ such that $\widetilde{K} $ satisfies (\ref{nearlysasakianstatistical}).\par
 In view of (\ref{nearlysasakianstatistical}), it can be readily shown that
 \begin{equation}\label{equivalence}
 \widetilde{\nabla}_{X}(\widetilde{\varphi} Y)
-- \widetilde{\varphi}\,\widetilde{\nabla}^{*}_{X} Y
+- \widetilde{\varphi}\,\widetilde{\nabla}^{\ast}_{X} Y
 + \widetilde{\nabla}_{Y}(\widetilde{\varphi} X)
-- \widetilde{\varphi}\,\widetilde{\nabla}^{*}_{Y} X
-= (\widetilde{\nabla}^{0}_{X}\widetilde{\varphi})Y
-+ (\widetilde{\nabla}^{0}_{Y}\widetilde{\varphi})X.
+- \widetilde{\varphi}\,\widetilde{\nabla}^{\ast}_{Y} X
+= (\widetilde{\nabla}^{g}_{X}\widetilde{\varphi})Y
++ (\widetilde{\nabla}^{g}_{Y}\widetilde{\varphi})X.
 \end{equation}
 \begin{theorem}
-Let $(\widetilde{M},\widetilde{\nabla} ,\widetilde{g},\widetilde{\varphi},\widetilde{\xi})$ be a nearly Sasakian statistical manifold and let  
+Let $(\widetilde{M},\widetilde{\nabla}, \widetilde{g},\widetilde{\varphi},\widetilde{\xi})$ be a nearly Sasakian statistical manifold and let  
 $\iota : (M, \nabla, g, \varphi, \xi) \longrightarrow (\widetilde{M}, \widetilde{\nabla}, \widetilde{g},\widetilde{\varphi},\widetilde{\xi})$ be an invariant immersion. Then the immersion $\iota$ is doubly minimal. Moreover, the second fundamental forms of the dual connections satisfy
 \begin{equation}
-B(X, \varphi Y) = \widetilde{\varphi}\, B^{*}(X,Y),
+B(X, \varphi Y) = \widetilde{\varphi}\, B^{\ast}(X,Y),
 \end{equation}
 for all $X,Y \in \Gamma(TM)$.
 \end{theorem}
@@ -214,58 +194,51 @@ $\iota : M \longrightarrow \widetilde{M}$ is invariant, we have (\ref{iotavarphi
 Using the Gauss formulas, we obtain the following decompositions.
 
 \[
-\widetilde{\nabla}_X(\widetilde{\varphi}\,\iota_*Y)
-=
-\widetilde{\nabla}_X(\iota_*(\varphi Y))
-=
-\iota_*(\nabla_X \varphi Y) + B(X,\varphi Y),
+\widetilde{\nabla}_{X}(\widetilde{\varphi}\,\iota_{\ast}Y)
+=\widetilde{\nabla}_X(\iota_{\ast}(\varphi Y))
+=\iota_{\ast}(\nabla_X \varphi Y) + B(X,\varphi Y),
 \]
 
 \[
-\widetilde{\varphi}(\widetilde{\nabla}^*_X \iota_*Y)
-=
-\iota_*(\varphi \nabla^*_X Y) + \widetilde{\varphi} B^*(X,Y),
+\widetilde{\varphi}(\widetilde{\nabla}^{\ast}_{X} \iota_{\ast}Y)
+=\iota_{\ast}(\varphi \nabla^{\ast}_{X} Y) + \widetilde{\varphi} B^{\ast}(X,Y),
 \]
 
 \[
-\widetilde{\nabla}_Y(\widetilde{\varphi}\,\iota_*X)
-=
-\iota_*(\nabla_Y \varphi X) + B(Y,\varphi X),
+\widetilde{\nabla}_Y(\widetilde{\varphi}\,\iota_{\ast}X)
+=\iota_{\ast}(\nabla_Y \varphi X) + B(Y,\varphi X),
 \]
 
 \[
-\widetilde{\varphi}(\widetilde{\nabla}^*_Y \iota_*X)
-=
-\iota_*(\varphi \nabla^*_Y X) + \widetilde{\varphi} B^*(Y,X).
+\widetilde{\varphi}(\widetilde{\nabla}^{\ast}_Y \iota_{\ast}X)
+=\iota_{\ast}(\varphi \nabla^*_Y X) + \widetilde{\varphi} B^{\ast}(Y,X).
 \]
 
 Comparing the tangential components in (\ref{equivalence}), we obtain
 \[
-\nabla_X(\varphi Y) - \varphi \nabla^*_X Y
-+
-\nabla_Y(\varphi X) - \varphi \nabla^*_Y X
-=
-(\nabla^0_X \varphi)Y + (\nabla^0_Y \varphi)X.
+\nabla_{X}(\varphi Y) - \varphi \nabla^{\ast}_{X} Y
++\nabla_{Y}(\varphi X) - \varphi \nabla^{\ast}_{Y} X
+=(\nabla^{g}_{X} \varphi)Y + (\nabla^{g}_{Y} \varphi)X.
 \]
 
 Comparing the normal components yields
 \[
 B(X,\varphi Y) + B(Y,\varphi X)
 =
-\widetilde{\varphi} B^*(X,Y) + \widetilde{\varphi} B^*(Y,X).
+\widetilde{\varphi} B^{\ast}(X,Y) + \widetilde{\varphi} B^{\ast}(Y,X).
 \]
 
-Since $B^*$ is symmetric, it follows that
+Since $B^{\ast}$ is symmetric, it follows that
 \[
-B(X,\varphi Y) = \widetilde{\varphi} B^*(X,Y),
+B(X,\varphi Y) = \widetilde{\varphi} B^{\ast}(X,Y),
 \qquad
-B^*(X,\varphi Y) = \widetilde{\varphi} B(X,Y).
+B^{\ast}(X,\varphi Y) = \widetilde{\varphi} B(X,Y).
 \]
 
 Let $\{e_i,\varphi e_i\}_{i=1}^{m}$ be a local orthonormal frame of $TM$ adapted to the structure. Then
 \[
 B(X,X) + B(\varphi X,\varphi X)
-= B(X,X) + \widetilde{\varphi} B^*(\varphi X,X).
+= B(X,X) + \widetilde{\varphi} B^{\ast}(\varphi X,X).
 \]
 
 Since
@@ -298,47 +271,47 @@ B(e_i,e_i) + B(\varphi e_i,\varphi e_i)
 \Big).
 \]
 
-By the previous identity, each term vanishes, hence $H=0$. The same argument applied to $B^*$ yields $H^*=0$.
+By the previous identity, each term vanishes, hence $H=0$. The same argument applied to $B^{\ast}$ yields $H^{\ast}=0$.
 
 Therefore, the immersion $\iota$ is doubly minimal, and the relation
 \[
-B(X,\varphi Y) = \widetilde{\varphi} B^*(X,Y)
+B(X,\varphi Y) = \widetilde{\varphi} B^{\ast}(X,Y)
 \]
 holds for all $X,Y \in \Gamma(TM)$.
 \end{proof}
 \begin{theorem}
-Let $(\widetilde{M}, \widetilde{\nabla}, \widetilde{g}, \widetilde{\varphi}, \widetilde{\xi})$ be a nearly Sasakian statistical manifold, and let $ \iota : M \longrightarrow \widetilde{M} $ be a $C$-totally real immersion. Denote by $(\nabla,g)$ and $(\nabla^*,g)$ the induced statistical structures on $M$, by $B$ and $B^*$ the corresponding second fundamental forms, and by $\widetilde{K}$ the difference tensor of $\widetilde{\nabla}$ and $\widetilde{\nabla}^*$.
+Let $(\widetilde{M}, \widetilde{\nabla}, \widetilde{g}, \widetilde{\varphi}, \widetilde{\xi}, \widetilde{\eta})$ be a nearly Sasakian statistical manifold, and let $ \iota : M \longrightarrow \widetilde{M} $ be a $C$-totally real immersion. Denote by $(\nabla,g)$ and $(\nabla^{\ast},g)$ the induced statistical structures on $M$, by $B$ and $B^{\ast}$ the corresponding second fundamental forms, and by $\widetilde{K}$ the difference tensor of $\widetilde{\nabla}$ and $\widetilde{\nabla}^{\ast}$.
 Then, for all $X,Y \in \Gamma(TM)$ and all normal vector fields $\xi$, we have
 \begin{eqnarray}
-B(X,Y) - B^*(X,Y) &=& 2\,(\widetilde{K}_X Y)^\perp,\\
-A_\xi^* X- A_\xi X &=& -2\,(\widetilde{K}_X \xi)^\top.
+B(X,Y) - B^{\ast}(X,Y) &=& 2\,(\widetilde{K}_X Y)^\perp,\\
+A_\xi^{\ast} X- A_{\xi} X &=& -2\,(\widetilde{K}_{X} \xi)^\top.
 \end{eqnarray}
 \end{theorem}
 \begin{proof}
 Using the Gauss formulas (\ref{Gauss and Weingarten}) and (\ref{Gauss and Weingarten1}),
 we obtain
 \begin{equation*}
-\iota_*(\nabla_X Y - \nabla^*_X Y) + B(X,Y) - B^*(X,Y)
-= 2\,\widetilde{K}_X \iota_* Y.  
+\iota_{\ast}(\nabla_{X} Y - \nabla^{\ast}_{X} Y) + B(X,Y) - B^{\ast}(X,Y)
+= 2\,\widetilde{K}_{X} \iota_{\ast} Y.  
 \end{equation*}
 Taking the normal component yields
 \[
-B(X,Y) - B^*(X,Y) = 2\,(\widetilde{K}_X Y)^\perp.
+B(X,Y) - B^{\ast}(X,Y) = 2\,(\widetilde{K}_{X} Y)^\perp.
 \]
 
 For a normal vector field $\xi$, using the Weingarten formulas (\ref{Gauss and Weingarten}) and (\ref{Gauss and Weingarten1}), and using again (\ref{tensorK}), we compare tangential components to obtain
 \[
-\iota_*(A_\xi^* X - A_\xi X) = -2\,(\widetilde{K}_X \xi)^\top,
+\iota_{\ast}(A_{\xi}^{\ast} X - A_{\xi} X) = -2\,(\widetilde{K}_X \xi)^\top,
 \]
 hence
 \[
-A_\xi^* X - A_\xi X = -2\,(\widetilde{K}_X \xi)^\top,
+A_{\xi}^{\ast} X - A_{\xi} X = -2\,(\widetilde{K}_{X} \xi)^\top,
 \]
 as required.
 \end{proof}
 \begin{corollary}
-If $\widetilde{K}_X Y = 0$ and $(\widetilde{K}_X \xi)^\top = 0$
-for all $X,Y \in \Gamma(TM)$, then $B = B^*, \, A_\xi = A_\xi^*$.
+If $\widetilde{K}_{X} Y = 0$ and $(\widetilde{K}_{X} \xi)^\top = 0$
+for all $X,Y \in \Gamma(TM)$, then $B = B^{\ast}, \, A_{\xi} = A_{\xi}^{\ast}$.
 
 In particular, if the immersion is minimal with respect to one statistical connection, then it is doubly minimal.
 \end{corollary}

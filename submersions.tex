@@ -1,0 +1,309 @@
+\section{Statistical Submersions from Nearly Sasakian Statistical Manifolds}
+
+Let $(M,g)$ and $(N,g_{N})$ be semi-Riemannian manifolds. A smooth surjective map
+$\pi : M \longrightarrow N$ is called a semi-Riemannian submersion if the differential
+$\pi_{\ast}$ has maximal rank and preserves the scalar product of horizontal vectors.
+
+Assume that $\pi : M \longrightarrow N$ is a semi-Riemannian submersion with
+$\dim M=m$ and $\dim N=n$. For each point $x\in N$, the inverse image
+$\pi^{-1}(x)$, endowed with the induced metric, is a semi-Riemannian submanifold of $M$ called the fiber over $x$, and denoted by $\overline{M}_{x}$. Its dimension is constant and equal to $m-n=s$.
+
+A vector field on $M$ is said to be vertical if it is tangent to the fibers. A vector field is called horizontal if it is orthogonal to the fibers with respect to $g$. At each point $p\in M$, let $\mathcal{V}_{p}$ and $\mathcal{H}_{p}$ denote the vertical and horizontal subspaces of $T_{p}M$, respectively. Then
+\begin{equation}\label{decomposition}
+TM=\mathcal{V}(M)\oplus \mathcal{H}(M).
+\end{equation}
+Denote by
+\begin{equation*}
+\mathcal{V}:TM\longrightarrow\mathcal{V}(M),
+\qquad
+\mathcal{H}:TM\longrightarrow\mathcal{H}(M)
+\end{equation*}
+the associated projection operators.
+
+A vector field $X$ on $M$ is called projectable if there exists a vector field $X_{*}$ on $N$ such that
+\begin{equation*}
+\pi_{\ast}(X_{p})=X_{*\,\pi(p)}
+\end{equation*}
+for every $p\in M$. In this case, $X$ and $X_{*}$ are said to be $\pi$-related. A horizontal projectable vector field is called a basic vector field.
+
+The following result is classical in the theory of semi-Riemannian submersions \cite{ONeill1966,Besse1987}.
+
+\begin{lemma}
+Let $X$ and $Y$ be basic vector fields on $M$, $\pi$-related to the vector fields $X_{*}$ and $Y_{*}$ on $N$, respectively. Then:
+\begin{enumerate}
+\item $g(X,Y)=g_{N}(X_{*},Y_{*})\circ\pi$;
+
+\item the horizontal component of $[X,Y]$ is basic and $\pi$-related to $[X_{*},Y_{*}]$;
+
+\item the horizontal component of $\nabla_{X}Y$ is basic and $\pi$-related to $\nabla^{N}_{X_{*}}Y_{*}$, where $\nabla$ and $\nabla^{N}$ denote the Levi-Civita connections on $M$ and $N$, respectively.
+\end{enumerate}
+\end{lemma}
+
+For each $x\in N$, the fiber $\pi^{-1}(x)$ endowed with the induced metric $\overline{g}$ will simply be denoted by $\overline{M}$ whenever no confusion arises.
+
+Let $(M,g,\nabla)$ be a statistical manifold and let
+$\pi :(M,g,\nabla)\longrightarrow (N,g_{N},\widehat{\nabla})$
+be a semi-Riemannian submersion. Denote by $\overline{\nabla}$ and $\overline{\nabla}^{*}$ the affine connections induced on the fiber $\overline{M}$. For vertical vector fields $U$ and $V$, we have
+\begin{equation}
+\overline{\nabla}_{U}V=\mathcal{V}(\nabla_{U}V),
+\qquad
+\overline{\nabla}^{*}_{U}V=\mathcal{V}(\nabla^{*}_{U}V).
+\end{equation}
+
+Moreover, the connections $\overline{\nabla}$ and $\overline{\nabla}^{*}$ are torsion-free and mutually conjugate with respect to $\overline{g}$. Consequently,
+$(\overline{M},\overline{g},\overline{\nabla})$
+and
+$(\overline{M},\overline{g},\overline{\nabla}^{*})$
+are statistical manifolds.
+
+Define the tensor field $S$ by
+\[
+S=\nabla-\nabla^{*}.
+\]
+Since $\nabla$ and $\nabla^{*}$ are conjugate connections, $S$ is symmetric, namely,
+\[
+S_{E}F=S_{F}E
+\]
+for all vector fields $E,F\in\Gamma(TM)$.
+
+The map
+\[
+\pi :(M,g,\nabla)\longrightarrow (N,g_{N},\widehat{\nabla})
+\]
+is called a statistical submersion if, for any basic vector fields $X$ and $Y$,
+\begin{equation}
+\pi_{*}(\nabla_{X}Y)_{p}
+=
+(\widehat{\nabla}_{X_{*}}Y_{*})_{\pi(p)}
+\end{equation}
+for every $p\in M$.
+
+Throughout this paper, the vector fields $U,V,W$ are assumed to be vertical, whereas $X,Y,Z$ denote horizontal vector fields.
+
+The fundamental tensors associated with the submersion are defined, for all vector fields $E,F$ on $M$, by
+\begin{equation}\label{tenseurT}
+T_{E}F
+=
+\mathcal{H}(\nabla_{\mathcal{V}E}\mathcal{V}F)
++
+\mathcal{V}(\nabla_{\mathcal{V}E}\mathcal{H}F),
+\end{equation}
+and
+\begin{equation}
+A_{E}F
+=
+\mathcal{H}(\nabla_{\mathcal{H}E}\mathcal{V}F)
++
+\mathcal{V}(\nabla_{\mathcal{H}E}\mathcal{H}F).
+\end{equation}
+
+Replacing $\nabla$ by $\nabla^{*}$ yields the tensors $T^{*}$ and $A^{*}$ satisfying
+\[
+T^{**}=T,
+\qquad
+A^{**}=A.
+\]
+
+For vertical vector fields $U,V$ and horizontal vector fields $X,Y$, the following identities hold:
+\begin{equation}
+g(T_{U}V,X)=-g(V,T^{*}_{U}X),
+\qquad
+g(A_{X}Y,U)=-g(Y,A^{*}_{X}U).
+\end{equation}
+
+Hence,
+\[
+T=0 \iff T^{*}=0,
+\qquad
+A=0 \iff A^{*}=0.
+\]
+Moreover, $A$ vanishes identically if and only if the horizontal distribution is integrable. If both $A$ and $T$ vanish identically, then $M$ is locally isometric to the Riemannian product of a fiber $\overline{M}_{x}$ and the base manifold $N$.
+
+We now recall the following characterization of statistical semi-Riemannian submersions \cite{AbeHasegawa2001}.
+
+\begin{theorem}
+Let $\pi : M \longrightarrow N$ be a semi-Riemannian submersion. Then $(M,g,\nabla)$ is a statistical manifold if and only if the following conditions hold:
+\begin{enumerate}
+\item
+\[
+\mathcal{H}S_{X}V=A_{X}V-A^{*}_{X}V;
+\]
+
+\item
+\[
+\mathcal{V}S_{X}V=T_{V}X-T^{*}_{V}X;
+\]
+
+\item
+\[
+(\overline{M},\overline{g},\overline{\nabla})
+\]
+is a statistical manifold for each $x\in N$;
+
+\item
+\[
+(N,g_{N},\widehat{\nabla})
+\]
+is a statistical manifold.
+\end{enumerate}
+\end{theorem}
+
+For the statistical submersion
+\[
+\pi :(M,g,\nabla)\longrightarrow (N,g_{N},\widehat{\nabla}),
+\]
+we shall use the following lemmas \cite{Takano2004}.
+
+\begin{lemma}
+If $X$ and $Y$ are horizontal vector fields, then
+\[
+A_{X}Y=-A^{*}_{Y}X.
+\]
+\end{lemma}
+
+\begin{lemma}
+For $X,Y\in\mathcal{H}(M)$ and $U,V\in\mathcal{V}(M)$, we have
+\[
+\nabla_{U}V=T_{U}V+\overline{\nabla}_{U}V,
+\qquad
+\nabla^{*}_{U}V=T^{*}_{U}V+\overline{\nabla}^{*}_{U}V,
+\]
+\[
+\nabla_{U}X=\mathcal{H}\nabla_{U}X+T_{U}X,
+\qquad
+\nabla^{*}_{U}X=\mathcal{H}\nabla^{*}_{U}X+T^{*}_{U}X,
+\]
+\[
+\nabla_{X}U=A_{X}U+\mathcal{V}\nabla_{X}U,
+\qquad
+\nabla^{*}_{X}U=A^{*}_{X}U+\mathcal{V}\nabla^{*}_{X}U,
+\]
+\[
+\nabla_{X}Y=\mathcal{H}\nabla_{X}Y+A_{X}Y,
+\qquad
+\nabla^{*}_{X}Y=\mathcal{H}\nabla^{*}_{X}Y+A^{*}_{X}Y.
+\]
+
+Furthermore, if $X$ is basic, then
+\[
+\mathcal{H}\nabla_{U}X=A_{X}U,
+\qquad
+\mathcal{H}\nabla^{*}_{U}X=A^{*}_{X}U.
+\]
+\end{lemma}
+
+We define the covariant derivatives of $T$ and $A$ by
+\begin{align}
+(\nabla_{E}T)_{F}V
+&=
+\nabla_{E}(T_{F}V)
+-
+T_{\nabla_{E}F}V
+-
+T_{F}(\nabla_{E}V),
+\\
+(\nabla_{E}A)_{F}Y
+&=
+\nabla_{E}(A_{F}Y)
+-
+A_{\nabla_{E}F}Y
+-
+A_{F}(\nabla_{E}Y),
+\end{align}
+for all $E,F\in TM$, $Y\in\mathcal{H}(M)$ and $V\in\mathcal{V}(M)$.
+
+\begin{definition}
+If $\pi : M \longrightarrow N$ is a semi-Riemannian submersion from a nearly Sasakian statistical manifold $(M,g,\nabla,\varphi,\xi,\eta)$ onto a statistical manifold $(N,g_N,\widehat{\nabla})$, such that
+each fiber of $\pi$ is invariant under the almost contact structure $\varphi$ and is tangent to the Reeb vector field $\xi$, then $\pi$ is said to be a nearly Sasakian statistical submersion.
+\end{definition}
+
+\begin{definition}
+Let $ \pi :(M, g, \nabla, \varphi ,\xi ,\eta )\longrightarrow (N, g_{N}, \widehat{\nabla})$ be a statistical submersion from a nearly Sasakian statistical manifold onto a statistical manifold.
+Such a submersion is said to be invariant whenever the vertical distribution is stable under the action of $\varphi$, namely, $
+\varphi (\ker \pi _*)\subset \ker \pi_{\ast}$. It is called anti-invariant if the image of the vertical distribution by $\varphi$ is contained in the horizontal distribution, that is, $
+\varphi (\ker \pi _{\ast})\subset (\ker \pi_{\ast})^{\perp }$.
+\end{definition}
+\begin{proposition}
+A non-trivial anti-invariant statistical submersion cannot exist from a nearly Sasakian statistical manifold if the Reeb vector field $\xi$ is vertical.
+\end{proposition}
+\begin{proof}
+Suppose that $\pi :(M, g, \nabla, \varphi ,\xi ,\eta )\longrightarrow (N, g_{N}, \widehat{\nabla})$ is an anti-invariant statistical submersion satisfying $\xi \in \ker \pi_{\ast}$.
+
+Since $\pi$ is anti-invariant, the image under $\varphi$ of every vertical vector field is horizontal. In particular, $
+\varphi (\xi )\in (\ker \pi_{\ast})^{\perp }$.
+
+On the other hand, the nearly Sasakian structure satisfies (\ref{eqstructure1_properties}). Hence $\varphi(\xi)$ is the zero vector field. Since the zero vector field belongs trivially to $\ker \pi_*$, it follows that $\varphi(\xi)\in \ker \pi_{\ast} \cap (\ker \pi_{\ast})^\perp$.
+
+Therefore, the anti-invariant condition becomes degenerate along the direction generated by $\xi$. Consequently, there exists no non-trivial anti-invariant statistical submersion with vertical Reeb vector field.
+\end{proof}
+\begin{theorem}
+Let $\pi :(M, g, \nabla, \varphi, \xi, \eta) \longrightarrow (N, g_{N}, \widehat{\nabla})$ be a statistical submersion from a nearly Sasakian statistical manifold onto a statistical manifold. If the characteristic vector field $\xi$ belongs to the horizontal distribution, namely $\xi \in (\ker \pi _{\ast})^{\perp }$, then $\pi$ is an anti-invariant statistical submersion.
+\end{theorem}
+\begin{proof}
+Let $U,V\in \ker \pi _{\ast}$ be arbitrary vertical vector fields. Since $\xi$ is horizontal, one has $g(\xi, U)=g(\xi, V)=0$. From the nearly Sasakian structure equation, $ \nabla^{g} _U\xi =-\varphi U+hU$, where $h$ is a symmetric $(1,1)$-tensor field defined by $hX=\varphi (\nabla^{g}_{\xi}\varphi)X$ such that $h^{2}X=(\nabla^{g}_{\xi}\varphi)^{2}X$. Using (\ref{tensorK1}), hence
+\begin{equation}\label{tenseurh}
+\varphi U=\nabla_U\xi -hU-\eta (U)g(\nabla_{\xi}\xi, \xi)\xi.
+\end{equation}
+Taking the inner product with $V$, we obtain
+\begin{eqnarray*}
+g(\varphi U, V)&=&g(\nabla_U\xi -hU-\eta (U)g(\nabla_{\xi}\xi, \xi)\xi, V)\\
+               &=&g(\nabla_U\xi, V)-g(hU, V)-\eta (U)\eta (V)g(\nabla_{\xi}\xi, \xi)\\
+               &=&g(\nabla_U\xi, V)-g(hU, V).
+\end{eqnarray*}
+Using the dual connection $\nabla^{\ast}$ and the compatibility condition of the statistical structure (\ref{duality}), since $\xi$ is horizontal and $V$ is vertical, $\nabla_U^{\ast}V$,
+which give
+\begin{equation*}
+g(\varphi U, V)=-g(\xi, \nabla_U V)-g(hU, V).
+\end{equation*}
+
+On the other hand, the tensor field $\varphi$ is skew-symmetric with respect to $g$, and by (\ref{tenseurT}) so
+\begin{equation*}
+g(\varphi U,V)=-g(U,\varphi V)=-g(\varphi V,U).
+\end{equation*}
+Combining these relations yields $g(\varphi U,V)=0$. Thus, $\varphi U$ is orthogonal to every vertical vector field $V\in \ker \pi_{\ast}$, and hence
+\begin{equation*}
+\varphi (\ker \pi _{\ast})\subset (\ker \pi _{\ast})^{\perp }.
+\end{equation*}
+
+Therefore, $\pi$ is an anti-invariant statistical submersion.
+\end{proof}
+
+\begin{theorem}
+Let $ \pi :(M, g, \nabla, \varphi, \xi, \eta )\longrightarrow (N, g_{N}, \widehat{\nabla })$ be an invariant statistical submersion from a nearly Sasakian statistical manifold onto a statistical manifold. Then the Reeb vector field $\xi$ is either vertical or horizontal.
+\end{theorem}
+
+\begin{proof}
+Suppose that $\pi$ is an invariant statistical submersion. Denote by (\ref{decomposition}). Decompose the Reeb vector field $\xi$ according to these distributions:
+\begin{equation}\label{deco}
+\xi =\xi^{\mathcal{V}}+\xi^{\mathcal{H}},\, \xi^{\mathcal{V}}\in \ker \pi_{\ast},\quad \xi^{\mathcal{H}}\in (\ker \pi_{\ast})^{\perp }.
+\end{equation}
+Since the almost contact structure satisfies (\ref{eqstructure1_properties}), we derive $\varphi\xi^{\mathcal{V}}+\varphi \xi^{\mathcal{H}}=0$, that is,
+$\varphi \xi^{\mathcal{H}}=-\varphi \xi^{\mathcal{V}}$. Because the submersion is invariant and $\xi^{\mathcal V}$ is vertical, one has $\varphi \xi^{\mathcal{V}}\in \ker \pi_{\ast}$. Consequently,
+$\varphi \xi^{\mathcal{H}}\in \ker \pi_{\ast}$.
+
+Next, let $U\in \ker \pi_{\ast}$ be arbitrary. Using the skew-symmetry of $\varphi$ with respect to the metric $g$, we obtain
+\begin{equation*}
+g(\varphi \xi^{\mathcal{H}},U)=-g(\xi^{\mathcal{H}},\varphi U).
+\end{equation*}
+Since $\pi$ is invariant, the vertical distribution is preserved by $\varphi$, and therefore $\varphi U\in \ker \pi_{\ast}$.
+
+On the other hand, $\xi^{\mathcal H}$ belongs to the horizontal distribution. Hence, $g(\xi^{\mathcal{H}},\varphi U)=0$, which implies $g(\varphi \xi^{\mathcal{H}},U)=0$ for every $U\in \ker \pi_{\ast}$.
+
+Thus, $\varphi \xi^{\mathcal H}$ is orthogonal to the vertical distribution. Since it is already vertical, we conclude that $
+\varphi \xi^{\mathcal H}=0$. From $\varphi \xi^{\mathcal{H}}
+=-\varphi \xi^{\mathcal{V}}$, it follows immediately that
+$\varphi \xi^{\mathcal V}=0$.
+
+Applying $\varphi^{2}$ to $\xi^{\mathcal V}$ and using the fundamental identity (\ref{eqstructure1}), we obtain $\xi^{\mathcal V}=\eta(\xi^{\mathcal V})\xi$. Substituting the decomposition (\ref{deco}), we arrive at
+\begin{equation*}
+0=(\eta(\xi^{\mathcal V})-1)\xi^{\mathcal V}
++\eta(\xi^{\mathcal V})\xi^{\mathcal H}.
+\end{equation*}
+Since the vertical and horizontal distributions are mutually orthogonal, the above equality yields either $\xi^{\mathcal V}=0$
+or $\xi^{\mathcal H}=0$.
+
+Therefore, the Reeb vector field $\xi$ is entirely vertical or entirely horizontal.
+\end{proof}
+
+
+

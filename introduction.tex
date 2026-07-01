@@ -27,123 +27,103 @@ for any vector field $X$ on $M$. The second fundamental form of $ M $ is defined
 \begin{equation}\label{eqfundamentalform}
 \Omega (X, Y)= g( X, \varphi Y)
 \end{equation}
-for any vector fields $ X $ and $ Y $ on $ M $.
+for any vector fields $ X $ and $ Y $ on $ M $. Taking into account the condition (\ref{eqstructure1_properties}), we further observe that $\Omega(\xi,\cdot)=0$.
 
-Let $\nabla^0$ denote the Levi--Civita connection associated with the metric $g$. The manifold $M$ is said to be nearly Sasakian if the following condition holds:
+Let $\nabla^{g}$ denote the Levi--Civita connection associated with the metric $g$. The manifold $M$ is said to be nearly Sasakian if the following condition holds:
 \begin{equation}\label{eqcaracteristic-nearly_sasakian}
-(\nabla^0_X \varphi) Y + (\nabla^0_Y \varphi) X = 2 g(X, Y)\, \xi - \eta(X) Y - \eta(Y) X,
+(\nabla^{g}_X \varphi) Y + (\nabla^{g}_Y \varphi) X = 2 g(X, Y)\, \xi - \eta(X) Y - \eta(Y) X,
 \end{equation}
 for all vector fields $X, Y$ on $M$ (see \cite{blair2010} for more information about the nearly Sasakian structure on the manifold). In particular, taking $Y = X$, one obtains
-\begin{equation}
-(\nabla_X \varphi)X = g(X,X)\xi - \eta(X)X.  
-\end{equation}
+\begin{equation*}
+(\nabla^{g}_X \varphi)X = g(X,X)\xi - \eta(X)X.  
+\end{equation*}
 \begin{remark}
 The converse follows by polarization; hence, the two formulations are equivalent.\par
 Every Sasakian manifold is naturally a nearly Sasakian manifold. However, the converse is not true in general \cite{BlairShowersYano1976}.
 \end{remark}
 
-According to \cite{uddin2023}, \cite{amari1985}, the triple $(M, g, \nabla)$ is called a statistical manifold if the affine connection $\nabla$ is a statistical connection, meaning it is torsion-free and satisfies the Codazzi condition. In addition, the dual (or conjugate) connection $\nabla^{\ast}$ with respect to the Riemannian metric $g$ is defined by
-\begin{equation}
-X \, g(Y, Z) = g(\nabla_X Y, Z) + g(Y, \nabla^*_X Z),
+According to \cite{uddin2023, amari1985}, the triple $(M, g, \nabla)$ is called a statistical manifold if the affine connection $\nabla$ is a statistical connection, meaning it is torsion-free and satisfies the Codazzi condition. In addition, the dual (or conjugate) connection $\nabla^{\ast}$ with respect to the Riemannian metric $g$ is defined by
+\begin{equation}\label{duality}
+X \, g(Y, Z) = g(\nabla_X Y, Z) + g(Y, \nabla^{\ast}_X Z),
 \end{equation}
 for any vector fields $X, Y, Z$ on $M$.
 
-If we denote by $\nabla^0$ the Levi–Civita connection of $g$, then one can write
-\begin{equation}
-\nabla^0 = \frac{1}{2} (\nabla + \nabla^*),
+The three connections under consideration are linked through the following fundamental relation: if $\nabla^{g}$ stands for the Levi–Civita connection of the Riemannian metric $g$, then one has
+\begin{equation}\label{connectionsduales}
+\nabla^{g} = \frac{1}{2}(\nabla + \nabla^{\ast}),
 \end{equation}
 and consequently
-\begin{equation}
-\nabla^* g = - \nabla g.
-\end{equation}
+\begin{equation*}
+\nabla^{\ast} g = - \nabla g.
+\end{equation*}
 
-Therefore, the triple $(M, g, \nabla^*)$ also defines a statistical manifold. In particular, if the torsion-free Codazzi connection $\nabla$ coincides with the Levi–Civita connection $\nabla^0$, then $\nabla = \nabla^0$.
+Therefore, the triple $(M, g, \nabla^{\ast})$ also defines a statistical manifold. In particular, if the torsion-free Codazzi connection $\nabla$ coincides with the Levi–Civita connection $\nabla^{g}$, then $\nabla = \nabla^{g}$.
 
 A $(1,2)$-tensor field $K$ on a statistical manifold $(M, g, \nabla)$ is defined by
 \begin{equation}\label{tensorK1}
-K_X Y = \nabla_X Y - \nabla^0_X Y.
+K(X, Y) = \nabla_X Y - \nabla^{g}_{X} Y.
 \end{equation}
 
-For simplicity of notation, we will write $K(X, Y)$ as $K_X Y$ in the following. Using the previous relations, $K$ can also be expressed as
+Using the previous relations, $K$ can also be expressed as
 \begin{equation}\label{tensorK}
-K = \nabla^0 - \nabla^* = \frac{1}{2} (\nabla - \nabla^*).
+K = \nabla^{g} - \nabla^{\ast} = \frac{1}{2} (\nabla - \nabla^{\ast}).
 \end{equation}
-
-Hence, it follows that $K$ satisfies the following symmetry properties for any vector fields $X, Y, Z$ on $M$:
+For simplicity of notation, we will write $K(X, Y)$ as $K_X Y$ in the following. Hence, it follows that $K$ satisfies the following symmetry properties for any vector fields $X, Y, Z$ on $M$:
 \begin{equation}\label{tenseurK}
-K_X Y = K_Y X, \qquad g(K_Z Y, X) = g(Y, K_Z X).
+K_{X}Y = K_{Y} X, \qquad g(K_{Z} Y, X) = g(Y, K_{Z} X).
 \end{equation}
 Let $(M, \nabla, g)$ be a statistical manifold. The curvature tensor of $\nabla$ is defined by
 \begin{equation}
-R(X,Y)Z
-=
-\nabla_X \nabla_Y Z
--
-\nabla_Y \nabla_X Z
--
-\nabla_{[X,Y]}Z,
+R(X,Y)Z=\nabla_X \nabla_Y Z-\nabla_Y \nabla_X Z-\nabla_{[X,Y]}Z,
 \quad X,Y,Z \in \Gamma(TM).
 \end{equation}
 
-We denote by $R^{*}$ the curvature of $\nabla^{*}$ and by $R^{0}$ that of the Levi-Civita connection $\nabla^{0}$.
+We denote by $R^{\ast}$ the curvature of $\nabla^{\ast}$ and by $R^{g}$ that of the Levi-Civita connection $\nabla^{g}$.
 
 The statistical curvature tensor is defined by
 \begin{equation}
-S(X,Y)Z
-=
-\frac{1}{2}\big(R(X,Y)Z + R^{*}(X,Y)Z\big),
+S(X,Y)Z=\frac{1}{2}\big(R(X,Y)Z + R^{\ast}(X,Y)Z\big),
 \quad X,Y,Z \in \Gamma(TM).
 \end{equation}
 
 Let $K$ be defined by (\ref{tensorK1}). Then
 \begin{equation}
-S
-=
-R^{0} + [K,K],
+S=R^{g} + [K,K],
 \quad
-[K,K](X,Y)Z
-=
-K_X(K_Y Z) - K_Y(K_X Z).
+[K,K](X,Y)Z=K_X(K_Y Z) - K_Y(K_X Z).
 \end{equation}
 
 The tensor $S$ satisfies, for all $X,Y,Z,W \in \Gamma(TM)$,
-\begin{align}
+\begin{align*}
 g(S(X,Y)Z,W)+g(S(Y,X)Z,W) &=0, \\
 g(S(X,Y)Z,W) +g(S(X,Y)W,Z)&=0, \\
 S(X,Y)Z + S(Y,Z)X + S(Z,X)Y &= 0, \\
 g(S(X,Y)Z,W) - g(S(Z,W)X,Y)&=0.
-\end{align}
+\end{align*}
 
 For a plane section $\Pi = \mathrm{span}\{u,v\} \subset T_xM$, the statistical sectional curvature is defined by
 \begin{equation}
-K(u \wedge v)
-=
-\frac{g(S(u,v)v,u)}
-{g(u,u)g(v,v)-g(u,v)^2}.
+K(u \wedge v)=\frac{g(S(u,v)v,u)}{g(u,u)g(v,v)-g(u,v)^2}.
 \end{equation}
 
 The manifold $(M, \nabla, g)$ is said to have constant statistical sectional curvature $k$ if
 \begin{equation}
-S(X,Y)Z
-=
-k\{g(Y,Z)X - g(X,Z)Y\}.
+S(X,Y)Z=k\{g(Y,Z)X - g(X,Z)Y\}.
 \end{equation}
 
 The Ricci tensor is given by
 \begin{equation}
-\mathrm{Ric}(Y,Z)
-=
-\mathrm{tr}\{X \longmapsto R(X,Y)Z\}.
+\mathrm{Ric}(Y,Z)=\mathrm{tr}\{X \longmapsto R(X,Y)Z\}.
 \end{equation}
 
 \begin{remark}
-If $\nabla = \nabla^{0}$, then $S = R^{0}$, recovering the classical Riemannian curvature tensor. Thus, $S$ extends the Riemannian curvature to statistical geometry.
+If $\nabla = \nabla^{g}$, then $S = R^{g}$, recovering the classical Riemannian curvature tensor. Thus, $S$ extends the Riemannian curvature to statistical geometry.
 \end{remark}
 
 
 \begin{definition}\cite{uddin2023} A nearly Sasakian statistical structure on $M$ is a quintuple $(\nabla, g, \varphi, \xi, \eta)$ consisting of a statistical structure $(\nabla, g)$ and a nearly Sasakian structure $(g, \varphi, \xi, \eta)$, satisfying
 \begin{equation}\label{nearlysasakianstatistical}
-K_X \varphi Y + K_Y \varphi X = -2 \varphi K_X Y,
+K_{X} \varphi Y + K_{Y} \varphi X = -2 \varphi K_{X} Y,
 \end{equation}
 for any vector fields $X, Y$ on $M$.
 
@@ -157,7 +137,7 @@ e_1 = \partial_x, \, e_2 = 2(\partial_y + x \partial_z), \, e_3 = \xi = \partial
 \end{eqnarray*}
 which are linearly independent at each point of $M$.
 
-Let $g$ denote the Riemannian metric on $M$ such that the basis $(e_1, e_2, e_4, e_5, \xi)$ is orthonormal:
+Let $g$ denote the Riemannian metric on $M$ such that the basis $(e_1, e_2, e_4, e_5, \xi)$ is orthonormal, i.e.,
 \begin{equation*}
 g(e_i, e_j) = \delta_{ij} \quad \text{for } i,j = 1,2,4,5, \quad g(\xi,\xi) = 1.
 \end{equation*}
@@ -178,55 +158,54 @@ Define the $ 1 $-form $\eta$ and the $(1,1)$-tensor field $\varphi$ by
 Relations (\ref{eqstructure1}) and (\ref{eqmetric_condition}) are satisfied, so $(\varphi, \xi, \eta, g)$ defines an almost contact metric structure on $M$.
 
 The non-vanishing Lie brackets of the vector fields are
-\begin{equation}
+\begin{equation*}
 [e_1, e_2] = 2 \, \xi, \quad [e_4, e_5] = 2 \, \xi,
-\end{equation}
-which lead to the following non-vanishing components of the Levi-Civita connection $\nabla^0$ compatible with $g$:
-\begin{eqnarray}
-\nabla^0_{e_1} e_2 &=& 2 \, \xi, \quad \nabla^0_{e_1} \xi = - e_2, \nonumber\\
-\nabla^0_{e_2} e_1 &=& - 2 \, \xi, \quad \nabla^0_{e_2} \xi = e_1, \nonumber\\
-\nabla^0_{\xi} e_1 &=& - e_2, \quad \nabla^0_{\xi} e_2 = 2 e_1, \quad
-\nabla^0_{\xi} e_4 = - e_5, \quad \nabla^0_{\xi} e_5 = 2 e_4, \nonumber\\
-\nabla^0_{e_4} e_5 &=& 2 \, \xi, \quad \nabla^0_{e_4} \xi = - e_5, \quad
-\nabla^0_{e_5} e_4 = - 2 \, \xi, \quad \nabla^0_{e_5} \xi = e_4. \nonumber
-\end{eqnarray}
+\end{equation*}
+which lead to the following non-vanishing components of the Levi-Civita connection $\nabla^{g}$ compatible with $g$:
+\begin{eqnarray*}
+\nabla^{g}_{e_1} e_2 &=& 2 \, \xi, \quad \nabla^{g}_{e_1} \xi = - e_2, \nonumber\\
+\nabla^{g}_{e_2} e_1 &=& - 2 \, \xi, \quad \nabla^{g}_{e_2} \xi = e_1, \nonumber\\
+\nabla^{g}_{\xi} e_1 &=& - e_2, \quad \nabla^{g}_{\xi} e_2 = 2 e_1, \quad
+\nabla^{g}_{\xi} e_4 = - e_5, \quad \nabla^{g}_{\xi} e_5 = 2 e_4, \nonumber\\
+\nabla^{g}_{e_4} e_5 &=& 2 \, \xi, \quad \nabla^{g}_{e_4} \xi = - e_5, \quad
+\nabla^{g}_{e_5} e_4 = - 2 \, \xi, \quad \nabla^{g}_{e_5} \xi = e_4. \nonumber
+\end{eqnarray*}
 
 Using these covariant derivatives, one can verify that relation (\ref{eqcaracteristic-nearly_sasakian}). Therefore, $(\varphi, \xi, \eta, g)$ defines a nearly Sasakian structure on $M$.\par
 
 On this basis, the non-vanishing components of the $(1,2)$-tensor $K$, defined by (\ref{tensorK}) are given by
-\begin{eqnarray}
+\begin{eqnarray*}
 K_{e_1} e_2 &=& K_{e_2} e_1 = e_3, \quad K_{e_1} e_3 = K_{e_3} e_1 = -e_2, \quad K_{e_2} e_3 = K_{e_3} e_2 = e_1, \nonumber\\
 K_{e_4} e_5 &=& K_{e_5} e_4 = e_3, \quad K_{e_4} e_3 = K_{e_3} e_4 = -e_5, \quad K_{e_5} e_3 = K_{e_3} e_5 = e_4,
-\end{eqnarray}
+\end{eqnarray*}
 all other components being zero. Using (\ref{tensorK1}) the non-vanishing components of the statistical connection $\nabla$ are therefore
-\begin{eqnarray}
+\begin{eqnarray*}
 \nabla_{e_1} e_2 &=& e_3, \quad \nabla_{e_1} e_3 = -e_2, \quad \nabla_{e_2} e_1 = e_3, \quad \nabla_{e_2} e_3 = e_1, \nonumber\\
 \nabla_{e_4} e_5 &=& e_3, \quad \nabla_{e_4} e_3 = -e_5, \quad \nabla_{e_5} e_4 = e_3, \quad \nabla_{e_5} e_3 = e_4,
-\end{eqnarray}
+\end{eqnarray*}
 while the dual connection $\nabla^{\ast}$ defined by (\ref{tensorK}) has the non-vanishing components
 \begin{eqnarray*}
 \nabla^*_{e_1} e_2 &=& -e_3, \quad \nabla^*_{e_1} e_3 = e_2, \quad \nabla^*_{e_2} e_1 = -e_3, \quad \nabla^*_{e_2} e_3 = -e_1, \nonumber\\
 \nabla^*_{e_4} e_5 &=& -e_3, \quad \nabla^*_{e_4} e_3 = e_5, \quad \nabla^*_{e_5} e_4 = -e_3, \quad \nabla^*_{e_5} e_3 = -e_4.
 \end{eqnarray*}
 
-Hence, the quintuple $(\nabla, g, \varphi, \xi, \eta)$ defines a nearly Sasakian statistical structure on $M$, with all conditions on symmetry and the Codazzi-type properties satisfied.
 The covariant derivative of the metric along the frame vectors is given by
-\begin{equation}
+\begin{equation*}
 (\nabla_{e_i} g)(e_j, e_k) = e_i(g(e_j, e_k)) - g(\nabla_{e_i} e_j, e_k) - g(e_j, \nabla_{e_i} e_k), \quad i,j,k = 1, \dots, 5.
-\end{equation}
+\end{equation*}
 
 A direct computation shows that the majority of components vanish. The only non-zero components are
-\begin{eqnarray}
+\begin{eqnarray*}
 (\nabla_{e_1} g)(e_1, e_2) &=& -2, \quad (\nabla_{e_1} g)(e_2, e_1) = -2, \nonumber\\
 (\nabla_{e_2} g)(e_1, e_2) &=& 2, \quad (\nabla_{e_2} g)(e_2, e_1) = 2.
-\end{eqnarray}
+\end{eqnarray*}
 
 All remaining components of $(\nabla_{e_i} g)(e_j, e_k)$ vanish. Hence, $(\nabla, g)$ defines a statistical structure on $M$. Moreover, the following relations are satisfied by the tensor $K$ with respect to the almost contact structure $\varphi$:
-\begin{eqnarray}
+\begin{eqnarray*}
 K_{e_1} \varphi(e_1) + K_{e_1} \varphi(e_1) &=& -2 e_2 = -2 \varphi K_{e_1} e_1, \nonumber\\
 K_{e_1} \varphi(e_2) + K_{e_2} \varphi(e_1) &=& -2 e_1 = -2 \varphi K_{e_1} e_2, \nonumber\\
 K_{e_2} \varphi(e_2) + K_{e_2} \varphi(e_2) &=& 2 e_2 = -2 \varphi K_{e_2} e_2. \nonumber
-\end{eqnarray}
+\end{eqnarray*}
 
 All other combinations of $K_{e_i} \varphi(e_j) + K_{e_j} \varphi(e_i)$ vanish. Therefore, the quintuple $(M, \nabla, g, \varphi, \xi, \eta)$ defines a nearly Sasakian statistical manifold.
 \end{example}

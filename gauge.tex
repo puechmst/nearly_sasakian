@@ -46,6 +46,99 @@ When $M=N$ and $f=\Id,$ a morphism between gauge structures $\left( M, \nabla^1\
     \label{eq:gage_eq}
     \nabla^2_X \theta Y = \theta \nabla^1_X Y, \, X,Y \in \Gamma\left( TM \right).
 \end{equation}
+Let $\mathring{\nabla}$ be an arbitrary connection. Let $K$ be a $(2,1)-$tensor. Then, one can form the 
+pair of connections $\nabla^1 = \mathring{\nabla}+K, \nabla^2 = \mathring{\nabla}-K.$ The gauge equation
+\begin{equation*}
+    \nabla^1 \phi = \phi \nabla^2
+\end{equation*}
+will be satisfied if:
+\begin{equation}
+    \label{eq:gauge_eq_from_connection}
+    \left(\mathring{\nabla}\right) = K \phi + \phi K.
+\end{equation}
+Let $H,V$ be the projectors $V= \eta \otimes \xi, \, H = \Id - V.$ 
+The next relations are obvious:
+\begin{equation*}
+    H\phi = \phi H\, H V = V H  = 0.
+\end{equation*}
+\begin{definition}
+    \label{def:sasaki_form}
+For an almost contact metric structure $\left(\phi,\xi,\eta,g\right)$ on $M$, the Sasaki (or fundamental) form $\Omega$ is defined by:
+\begin{equation}
+    \Omega(X,Y) = g\left( X, \phi Y \right).
+\end{equation}
+\end{definition}
+\begin{proposition}
+    \label{prop:nabla_omega}
+    Let $\nabla$ be a metric connection. Then:
+    \begin{equation}
+        \begin{split}
+        & \left( \nabla_X \Omega \right)(Y,Z) = g\left( Y, \left( \nabla_X \phi \right) Z\right) \\
+        & \left( \nabla_X \eta \right)(Y) = g\left( Y, \nabla_X \xi\right).
+        \end{split}
+    \end{equation}
+\end{proposition}
+\begin{proof}
+    Using $\nabla g= 0$, it comes:
+    \begin{equation*}
+        \begin{split}
+        \left( \nabla_X \Omega \right)(Y,Z) & = g\left( \nabla_X Y, \phi Y \right) + g \left( Y, \nabla_X \phi Z \right) 
+        - g\left( \nabla_X Y, \phi Z \right)- g\left( Y, \phi \nabla_X  Z\right)\\
+        & = g\left( Y, \nabla_X \phi Y - \phi \nabla_X Z \right) = g\left( Y, \left( \nabla_X \phi \right) Z\right).
+        \end{split}
+    \end{equation*}
+For the second equality:
+\begin{equation*}
+    \begin{split}
+        \left( \nabla_X \eta \right)(Y) &= Xg\left( \xi , Y \right) - g\left( \eta, \nabla_X Y \right) \\
+        &= g\left( \nabla_X \xi, Y \right) + g\left( \xi, \nabla_X Y \right)- g\left( \xi, \nabla_X Y \right)\\ 
+        & = g\left( \nabla_X \xi, Y \right)
+    \end{split}
+\end{equation*}
+\end{proof}
+In \cite[Thorem 2.]{Motomiya1968}, the author proves the existence of a unique linear connection $\tilde{\nabla}$ such that $g,\phi,\xi,\eta$ are parallel with respect to it. $\tilde{\nabla}$ has generally a non-zero torsion that is given explicitly in the same theorem.
+
+Since $(\tilde{\nabla} \phi) = 0,$ there is a  gauge equation $\tilde{\nabla} \phi - \phi \tilde{\nabla} = (\tilde{\nabla}\phi)=0.$ Furthermore, the fundamental form $\Omega$ is $\tilde{\nabla}$-parallel
+
+Starting with $\tilde{\nabla},$ one can construct pairs of dual connections $\nabla = \tilde{\nabla} + K, \nabla^* = \tilde{\nabla} -K$ where $K$ is a symmetric (2,1)-tensor.
+To ensure that the gauge equation $\nabla^* \phi = \phi \nabla$ is satisfied, one must have:
+\begin{equation}
+    K \phi = - \phi K.
+\end{equation}
+Composing with $\phi$ on both sides yields:
+\begin{equation}
+    \phi K \phi = H K,
+\end{equation}
+where $H$ is the projector on $\ker \eta.$ Applying $H$ then gives:
+\begin{equation}
+\label{eq:gauge_h}
+    H\left( \phi K \phi -K \right) = 0.
+\end{equation}
+
+Let $(X_i, Y_i, \xi)$ be an orthonormal local frame such that $\phi X_i = Y_i, \phi Y_i = -X_i.$ In the sequel, plain indices $i$ refer to $X_i$, tilde indices $\tilde{i}$ to $Y_i.$ 
+Using equation \ref{eq:gauge_h}, one can deduce the relations satisfied by the components of $K$ on the family $X_i,Y_i:$
+\begin{equation}
+    \label{eq:k_components}
+    \begin{split}
+    & K_{i,j}^k = -K_{i,\tilde{j}}^{\tilde{k}},\, K_{i,\tilde{j}}^k = K_{ij}^{\tilde{k}} \\
+    & K_{\tilde{i},j}^k = -K_{\tilde{i}\tilde{j}}^{\tilde{k}}, \, K_{\tilde{i}\tilde{j}}^k = 
+    K_{\tilde{i},j}^{\tilde{k}}.
+    \end{split}
+\end{equation}
+Taking these relations into account, $4n^3$ free coefficients remain. 
+The symmetry of $K$ further impose relations:
+\begin{equation}
+     \begin{split}
+    & K_{i,j}^k = K_{i,k}^j,\, K_{\tilde{i},j}^k = K_{\tilde{i},k}^{j} \\
+    & K_{i,j}^{\tilde{k}} = K_{i,\tilde{k}}^{j}, \, K_{\tilde{i},j}^{\tilde{k}} = K_{\tilde{i}\tilde{k}}^j, 
+    \end{split}
+\end{equation}
+so $2n^3$ free parameters completely determine $K$. Finally, the torsion of the $\nabla$ connection is given by:
+\begin{equation}
+    T^\nabla(X,Y) = T^{\tilde{\nabla}}(X,Y) + K(X,Y) -K(Y,X).
+\end{equation}
+To make it vanish, we must add linear relations for couples $(i,j),(\tilde{i},j),(\tilde{i},\tilde{j})$ 
+We thus have the proposition:
 \begin{proposition}
 \label{prop:gauge_almost_contact}
 Let $\left(\phi,\xi,\eta,g\right)$ be an almost contact metric structure on $M.$ There exists an affine connection $\nabla$ such that:
@@ -53,34 +146,7 @@ Let $\left(\phi,\xi,\eta,g\right)$ be an almost contact metric structure on $M.$
     \nabla^\star \phi = \phi \nabla.
 \end{equation*}
 \end{proposition}
-\begin{proof}
-A more general result can be found in \cite{gnandi2022}. A simpler proof is given here.
-The structure group of $M$ is reducible to $U(n) \times 1,$ hence there exists a connection $\nabla$ such that $\nabla \Omega = 0, \, \nabla \xi = 0.$ 
-Since $\Omega(X,Y) = g\left( \phi X, Y\right), $ it comes, for any
-$X,Y,Z \in \Gamma\left( TM \right)$:
-\begin{equation*}
-\begin{split}
-    0 & = \left(\nabla_Z \Omega\right)(X,Y) = Z \left( g\left(\phi X, Y \right)
-    \right) - g\left( \phi \nabla_Z X, Y \right) - g\left( \phi X , \nabla_Z Y \right) \\
-    & = g\left(\nabla^*_Z \phi X, Y\right) + g\left(\phi X, \nabla_Z Y  \right)  - g\left( \phi \nabla_Z X, Y \right) - g\left( \phi X , \nabla_Z Y \right)\\
-    & = g\left(\nabla^*_Z \phi X - \phi \nabla_Z X, Y \right).
-    \end{split}
-\end{equation*}
-Thus:
-\[
-\nabla^*_Z \phi X - \phi \nabla_Z X= 0, \quad X,Z \in \Gamma \left(TM \right).
-\]
-\end{proof}
-\begin{remark}
-    The connection $\nabla$ defined that way is not unique. 
-\end{remark}
-\begin{remark}
-Since, $\eta(\xi) = 1,$ it comes,for all $X:$
-\[
-    X\left(\eta(\xi)\right) = 0 = \nabla_X(\eta)(\xi) + \eta\left(\nabla_X \xi \right)  = \nabla_X(\eta)(\xi).
-    \]
-    This property can be used instead of $\nabla \xi = 0$ for defining $\nabla.$
-\end{remark}
+
 
 From now, it is assumed that an almost contact metric structure $\left(\phi,\xi,\eta,g\right)$ has been fixed 
 and $\nabla$ is an affine connection constructed by proposition \ref{prop:gauge_almost_contact}.
@@ -137,9 +203,10 @@ Straightforward from the gauge equation.
 \end{equation*}
 \end{proof}
 \begin{corollary}
-    If $\phi$ is $\nabla$-invariant, then $\nabla$ is the Levi-Civita connection for $\tilde{g}$ on 
-    $\ker \eta.$ It is unique and $\nabla=\nabla^*$ on $\ker \eta.$
+    If $\phi$ is $\nabla$-invariant, then $\nabla$ is a metric connection for $\tilde{g}$ on 
+    $\ker \eta.$ 
 \end{corollary}
+
 
 
 \begin{proposition}
@@ -184,9 +251,9 @@ Taking $X = \xi$ in equation \ref{eq:gauge_nearly_sasakian} yields $\phi D \left
     For $X,Y \in \Gamma \left(TM \right):$
     \[
     \phi D \left( Y, \phi X \right)-\phi D\left( X, \phi Y \right)
-     = T^{\nabla^*}(\phi X, \phi Y) + N_\phi(X,Y),
+     = T^{\nabla^*}(\phi X, \phi Y) - HT^{\nabla}(X,Y) + N_\phi(X,Y),
     \]
-    where $T^{\nabla^*}$ is the torsion of $\nabla^*$ and $N_\phi$ is the Nijenhuis tensor of $\phi.$
+    where $T^{\nabla}$ (resp. $T^{\nabla^*}$) is the torsion of $\nabla$ (resp. $\nabla^*$) and $N_\phi$ is the Nijenhuis tensor of $\phi.$
 \end{proposition}
 \begin{proof}
 Let $X,Y \vf:$
@@ -206,17 +273,18 @@ Introducing the difference tensor $D$ allows to use again the gauge equation:
          - \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right] \\
          & = \phi \left(\phi \nabla_Y  X + D \left(Y, \phi X \right) + \left[ \phi X, Y \right] - \phi \nabla_X Y - D\left( X, \phi Y \right)
          - \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right] \\
-         & =  \phi \left(-\phi [X,Y] + D \left(Y, \phi X \right) + \left[ \phi X, Y \right]  - D\left( X, \phi Y \right)
+         & =  \phi \left(-\phi [X,Y] \phi T^{\nabla}(X,Y)
+          + D \left(Y, \phi X \right) + \left[ \phi X, Y \right]  - D\left( X, \phi Y \right)
          - \left[\phi Y, X \right]\right)- \left[ \phi X, \phi Y \right] \\
-         & = -\phi^2 [X,Y] + \phi [Y, \phi X] - \phi [X, \phi Y] - \left[ \phi X, \phi Y \right] -\phi D\left( X, \phi Y \right) + \phi  D \left(Y, \phi X \right) \\
-         &= -N_\phi(X,Y) -\phi D\left( X, \phi Y \right) + \phi  D \left(Y, \phi X \right).
+         & = -\phi^2 [X,Y] -\phi^2 T^\nabla(X,Y) + \phi [Y, \phi X] - \phi [X, \phi Y] - \left[ \phi X, \phi Y \right] -\phi D\left( X, \phi Y \right) + \phi  D \left(Y, \phi X \right) \\
+         &= -N_\phi(X,Y) -\phi^2 T^\nabla(X,Y) -\phi D\left( X, \phi Y \right) + \phi  D \left(Y, \phi X \right).
     \end{split}
 \end{equation*}
 \end{proof}
 \begin{remark}
     If the torsion $T^{\nabla^*}$ vanishes on $\ker \eta,$ then:
     \[
-    \phi D\left( X, \phi Y \right) - \phi  D \left(Y, \phi X \right) =
+    \phi D\left( X, \phi Y \right) - \phi  D \left(Y, \phi X \right) - \phi^2 T(X,Y)=
     N_\phi(X,Y).
     \]
 \end{remark}

@@ -1,0 +1,392 @@
+\section{The gauge equation for nearly Sasakian and nearly Kähler manifolds}
+Through this section, $M$ is a smooth manifold and $\Gamma$ is the sheaf of local sections of $TM$. For $E$ a vector bundle on $M$, the space of
+$E$-valued differential forms of degree $p \in \mathbb{N}$ will be denoted by $\Omega\left( M, E \right)$. An affine (or Koszul) connection on $TM$ is a mapping:
+\begin{equation*}
+\begin{tikzcd}
+\nabla \colon \Omega^0(M;TM) = \Gamma(TM) \longrightarrow \Omega^1\left( M;TM \right)
+\end{tikzcd}
+\end{equation*}
+such that, for any $f \in C^\infty(M)$ and any $X,Y \in \Gamma(TM)$,
+\begin{equation*}
+\nabla_X (f Y) = X(f) Y + f \nabla_{X} Y.
+\end{equation*}
+\begin{notation}
+If $\nabla$ is an affine connection, the image of $X \in \Gamma \left( TM \right)$ is usually denoted by $\nabla_{X}$ and its action on $Y \in \Gamma \left( TM \right)$ by $\nabla_{X} Y$.
+\end{notation}
+The torsion of $\nabla$ is
+\begin{equation*}
+T^\nabla \colon (X,Y) \in \Gamma \left( TM \right)^{2} \longmapsto \nabla_{X} Y - \nabla_{Y} X-[X,Y].
+\end{equation*}
+and the curvature of $\nabla$ is
+\begin{equation*}
+R^\nabla \colon (X,Y,Z) \in \Gamma \left( TM \right)^3 \longmapsto \nabla_{X} \nabla_{Y} Z - \nabla_{Y} \nabla_{X} Z - \nabla_{[X,Y]} Z.
+\end{equation*}
+\begin{definition}
+\label{def:gauge_structure}
+A gauge structure is a couple $\left( M, \nabla \right),$ where $M$ is a smooth manifold and $\nabla$ an affine connection on $TM$.
+\end{definition}
+
+\begin{definition}
+\label{prop:gauge_category}
+The category $\mathbf{Gau}$ has objects the gauge structures and as morphisms the commutative diagrams:
+\begin{equation*}
+\begin{tikzcd} 
+\Gamma\left( TM \right) \ar[r,"\nabla^{1}"] \ar[d,"\theta"] & \Gamma \left( TM^{\ast} \otimes TM \right) \ar[d,"\Id \otimes \theta"] \\
+\Gamma\left( TN \right) \ar[r,"\theta^{\ast} \nabla^{2}"] & \Gamma\left( TM^{\ast} \otimes TN \right)
+\end{tikzcd}
+\end{equation*}
+where $\theta$ is a vector bundle morphism and the pullback $\theta^{\ast} \nabla^{2}$ is defined by
+\begin{equation*}
+\left(\theta^{\ast} \nabla^{2} \right)_{Y} X = \nabla^{1}_{df (Y)} (\theta X).
+\end{equation*}
+\end{definition}
+When $M=N$ and $f=\Id,$ a morphism between gauge structures $\left( M, \nabla^1\right)$ and $\left( M, \nabla^2\right)$ is characterized by the so-called gauge equation:
+\begin{equation}
+    \label{eq:gage_eq}
+    \nabla^2_X \theta Y = \theta \nabla^1_X Y, \, X,Y \in \Gamma\left( TM \right).
+\end{equation}
+Let $\mathring{\nabla}$ be an arbitrary connection. Let $K$ be a $(1, 2)$-tensor. Then, one can form the 
+pair of connections $\nabla^{1} = \mathring{\nabla}+K, \nabla^{2} = \mathring{\nabla}-K.$ The gauge equation
+\begin{equation*}
+\nabla^{1} \varphi = \varphi \nabla^{2}
+\end{equation*}
+will be satisfied if
+\begin{equation}\label{eq:gauge_eq_from_connection}
+ \mathring{\nabla}\varphi = K \varphi + \varphi K.
+\end{equation}
+\begin{proposition}\label{propositiondecomposition}
+Let $V = \eta \otimes \xi$ and $H = \mathrm{Id} - V$ be the associated complementary projectors. Then
+\[
+HV = VH = 0, 
+\quad 
+H\varphi = \varphi H = \varphi.
+\]
+\end{proposition}
+
+\begin{proof}
+Since $H = \mathrm{Id} - V$, we obtain
+\[
+HV = (\mathrm{Id}-V)V = V - V^{2} = 0,
+\quad
+VH = V - V^{2} = 0,
+\]
+since $V^{2} = V$.
+
+Moreover,
+\[
+H\varphi = \varphi - V\varphi,
+\quad
+\varphi H = \varphi - \varphi V.
+\]
+Now by (\ref{eqstructure1_properties}), we have
+\[
+V\varphi = (\eta \circ \varphi)\otimes \xi = 0,
+\quad
+\varphi V = \eta(\cdot)\,\varphi\xi = 0,
+\]
+which implies $H\varphi = \varphi H = \varphi$.
+\end{proof}
+
+
+The $2$-form defined in (\ref{eqfundamentalform}) is the Sasaki (fundamental) $2$-form associated with the almost contact metric structure $(\varphi, \xi, \eta, g)$.
+
+\begin{corollary}
+Let $V$ and $H$ be the associated complementary projectors. Let $\Omega$ be the Sasaki fundamental $2$-form defined by (\ref{eqfundamentalform}). Then, for all $X,Y \in \Gamma(TM)$,
+\begin{equation}
+\Omega(HX,HY)=\Omega(X,Y), \quad \Omega(VX,Y)=\Omega(X,VY)=0. 
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Using Proposition \ref{propositiondecomposition}, we get
+\begin{equation*}
+\Omega(HX,HY)=g(HX,\varphi HY)=g(X,\varphi Y)=\Omega(X,Y).
+\end{equation*}
+Moreover, since $\varphi(VX)=0$, we obtain $\Omega(VX,Y)=\Omega(X,VY)=0$.
+\end{proof}
+
+\begin{proposition}
+Let $\nabla$ be a metric connection. Then, for all vector fields $X,Y,Z \in \Gamma(TM)$,
+\begin{equation}
+(\nabla_{X} \Omega)(Y,Z) = g\big(Y, (\nabla_{X} \varphi)Z\big),
+\quad
+(\nabla_{X} \eta)(Y) = g\big(\nabla_{X} \xi, Y\big).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Using $\nabla g= 0$, it comes:
+\begin{equation*}
+\begin{split}
+\left( \nabla_{X} \Omega \right)(Y,Z) & = g\left( \nabla_{X} Y, \varphi Y \right) + g \left( Y, \nabla_{X} \varphi Z \right) 
+        - g\left( \nabla_{X} Y, \varphi Z \right)- g\left( Y, \varphi \nabla_{X}  Z \right)\\
+        & = g\left( Y, \nabla_{X} \varphi Y - \varphi \nabla_{X} Z \right) = g\left( Y, \left( \nabla_{X} \varphi \right) Z\right).
+\end{split}
+\end{equation*}
+For the second equality:
+\begin{equation*}
+\begin{split} 
+\left( \nabla_{X} \eta \right)(Y) &= Xg\left( \xi , Y \right) - g\left( \eta, \nabla_{X} Y \right) \\
+        &= g\left( \nabla_{X} \xi, Y \right) + g\left( \xi, \nabla_{X} Y \right)- g\left( \xi, \nabla_{X} Y \right)\\ 
+        & = g\left( \nabla_{X} \xi, Y \right).
+\end{split}
+\end{equation*}
+Therefore, the proposition is proved.
+\end{proof}
+
+In \cite[Thorem 2.]{Motomiya1968}, the author proves the existence of a unique linear connection $\tilde{\nabla}$ such that $g, \varphi, \xi$ and  $\eta$ are parallel with respect to it. $\tilde{\nabla}$ has generally a non-zero torsion, that is, given explicitly in the same theorem.
+
+Since $\tilde{\nabla} \varphi = 0$, there is a  gauge equation $\tilde{\nabla} \varphi - \varphi \tilde{\nabla} = - \varphi \tilde{\nabla}=0$. Furthermore, the fundamental form $\Omega$ is $\tilde{\nabla}$-parallel, that is, $\tilde{\nabla} \Omega=0 $.
+
+Starting with $\tilde{\nabla}$, one can construct pairs of dual connections $\nabla = \tilde{\nabla} + K, \nabla^* = \tilde{\nabla} - K$ where $K$ is a Riemann-symmetric $(1, 2)$-tensor.
+To ensure that the gauge equation $\nabla^* \varphi = \varphi \nabla$ is satisfied, one must have
+\begin{equation}
+\label{eq:gauge_k}
+K\left(X, \varphi Y\right) = - \varphi K(X,Y), \, X,Y \in \Gamma(TM).
+\end{equation}
+Taking $Y=\xi$ yields $K(X,\xi) \in \ker \varphi, \, X \in \Gamma(TM),$ hence:
+\begin{equation}
+\label{eq:k_vertical}
+    g\left( K\left(X,\xi\right),Y\right)=
+    g\left( \varphi K\left(X,\xi\right),\varphi Y\right)
+    + \eta \left( K\left(X,\xi\right) \right)
+    \eta\left(Y\right) = \eta \left( K\left(X,\xi\right) \right)
+    \eta\left(Y\right)
+\end{equation}
+Putting $\alpha(X)= \eta \left( K\left(X,\xi\right) \right),$ equation\ref{eq:k_vertical} becomes:
+\begin{equation}
+     g\left( K\left(X,\xi\right),Y\right)= \alpha(X)\eta(Y).
+\end{equation}
+$K$ being Riemann-symmetric:
+\begin{equation}
+    g\left( K\left(X,\xi\right),Y\right)=g\left( K\left(X,Y\right),\xi\right),
+\end{equation}
+thus:
+\begin{equation}
+    \alpha(X)\eta(Y) = \eta\left( K(X,Y) \right).
+\end{equation}
+Taking $Y \in \ker \eta$ shows that $K(X,Y) \in \ker \eta.$
+
+
+Composing equation \ref{eq:gauge_k} with $\varphi$ on both sides yields:
+\begin{equation}
+\varphi K \varphi = H K,
+\end{equation}
+where $H$ is the projector on $\ker \eta$. Applying $H$ then gives:
+\begin{equation}\label{eq:gauge_h}
+H\left( \varphi K \varphi -K \right) = 0.
+\end{equation}
+
+Let $(X_{i}, Y_{i})$ be an orthonormal local frame of $\ker \eta$ such that $\varphi X_{i} = Y_{i}, \varphi Y_{i} = -X_{i}$. 
+This induces a natural splitting $\ker \eta = E^+ \oplus E^-$ and with respect to it, 
+the expression of $\phi$ is:
+\begin{equation}
+    \phi = \begin{pmatrix}
+    0 & - \Id \\
+    \Id & 0
+    \end{pmatrix}
+\end{equation}
+Since $K$ preserves $\ker \eta,$ it can be written in the same frame as:
+\begin{equation}
+    K(X,\cdot) = \begin{pmatrix}
+    A(X) & B(X) \\
+    C(X) & D(X)
+    \end{pmatrix},
+\end{equation}
+where $A(X),B(X),C(X),D(X)$ are one forms with values in $TM^* \otimes TM.$
+The gauge equation implies $C(X)=B(X), D(X)=-A(X),$ so:
+\begin{equation}
+    K(X,\cdot) = \begin{pmatrix}
+    A(X) & B(X) \\
+    B(X) & -A(X)
+    \end{pmatrix}
+\end{equation}
+where $A_X,B_X$ are symmetric.
+Finally, in the local basis $(X_{i}, Y_{i},\eta):$
+\begin{equation}
+    K(X,\cdot) = \begin{pmatrix}
+    A(X) & B(X) & 0\\
+    B(X) & -A(X) & 0 \\
+    0 & 0 & \alpha(X)
+    \end{pmatrix}
+\end{equation}
+
+We thus have the next proposition.
+\begin{proposition}\label{prop:gauge_almost_contact1}
+Let $\left(\varphi, \xi, \eta, g \right)$ be an almost contact metric structure on $M$. The set of affine connections $\nabla$ such that
+\begin{equation*}
+\nabla^{\ast} \varphi = \varphi \nabla.
+\end{equation*}
+is an affine space.
+\end{proposition}
+Finally, the torsion of the $\nabla$ connection is given by
+\begin{equation}
+T^\nabla(X,Y) = T^{\tilde{\nabla}}(X,Y) + K(X,Y) -K(Y,X).
+\end{equation}
+To make it vanish on $\ker \eta,$ on must have:
+\begin{equation}
+- T^{\tilde{\nabla}}(X,Y) = K(X,Y) -K(Y,X),
+\end{equation}
+According to the splitting $E^+ \oplus E^-,$ a vector $X \in \ker \eta$ will be written as $X=X^+ + X^-.$
+
+
+From now, it is assumed that an almost contact metric structure $\left(\varphi, \xi, \eta, g \right)$ has been fixed 
+and $\nabla$ is an affine connection constructed by Proposition \ref{prop:gauge_almost_contact1}.
+\begin{proposition}\label{prop:nabla_eta}
+The covariant derivative of the $1$-form $\eta$ is determined by the covariant derivative of the Reeb vector field $\xi$ through the relation
+\begin{equation*}
+(\nabla_X \eta)(Y)=g(\nabla_X^{\ast} \xi,Y),
+\end{equation*}
+for all $X,Y \in \Gamma(TM)$.
+\end{proposition}
+\begin{proof}
+Using (\ref{eqeta_metric}) and (\ref{duality}), we obtain
+\begin{equation*}
+\begin{split}
+\left(\nabla_{X} \eta\right) Y & = X g\left(\xi, Y\right) - g \left(\xi, \nabla_{X} Y \right) \\
+     &= g\left(\nabla^{\ast}_{X} \xi,Y\right) +  g \left(\xi, \nabla_{X} Y \right) - g \left(\xi, \nabla_{X} Y \right) \\
+     &= g\left(\nabla^{\ast}_{X} \xi,Y\right),
+\end{split}
+\end{equation*}
+as required.
+\end{proof}
+
+\begin{proposition}\label{prop:nabla_phi_diff1}
+For all vector fields $X,Y \in \Gamma(TM)$, the covariant derivatives of $\varphi$ with respect to the dual connections $\nabla$ and $\nabla^{\ast}$ are given by
+\begin{equation*}
+\begin{split}
+(\nabla_{X} \varphi)Y &= D(X,\varphi Y),\\
+(\nabla_{X}^{\ast} \varphi)Y &= \varphi D(X,Y).
+\end{split}
+\end{equation*}
+\end{proposition}
+
+\begin{proof}
+The result follows directly from the gauge equation.
+\end{proof}
+
+\begin{proposition}\label{prop:nabla_g_tilde1}
+Let $\tilde{g}$ be the pseudo-Riemannian metric defined by
+\begin{equation*}
+\tilde{g}(X,Y) = g\left( \varphi X, \varphi Y\right).   
+\end{equation*}
+Then for any $X,Y,Z \in \Gamma\left( TM \right)$, we have
+\begin{equation*}
+\left(\nabla_{Z} \tilde{g}\right)(X,Y) = -g\left(X, \varphi \left( \nabla_{Z} \varphi \right)Y\right).
+\end{equation*}
+\end{proposition}
+\begin{proof}
+By the definition of the metric $\tilde {g}$ and the duality relation (\ref{duality}) between $\nabla$ and $\nabla^*$, we have
+\begin{equation*}
+\begin{split}
+\left(\nabla_{Z}\tilde{g}\right)(X,Y)
+        &= g\left(\nabla^{\ast}_{Z} \varphi X, \varphi Y\right)
+        + g\left(\varphi X, \nabla_{Z} \varphi Y\right)
+        - g\left(\varphi \nabla_{Z} X, \varphi Y\right)
+        - g\left(\varphi X, \varphi \nabla_{Z} Y\right) \\
+        &= g\left(\varphi X, (\nabla_{Z} \varphi)Y\right) \\
+        &= -g\left(X, \varphi (\nabla_{Z} \varphi)Y\right).
+\end{split}
+\end{equation*}
+This proves the desired identity.
+\end{proof}
+\begin{corollary}
+If $\varphi$ is $\nabla$-invariant, then $\nabla$ is a metric connection for $\tilde{g}$ on $\ker \eta$. 
+\end{corollary}
+
+\begin{proposition}\label{prop:contact_metric_d_tensor}
+For all vector fields $X, Y, Z \in \Gamma(TM)$,
+\begin{equation*}
+g\bigl(X, D(Z,Y)\bigr)=g\bigl(X,\varphi D(Z,\varphi Y)\bigr).
+\end{equation*}
+\end{proposition}
+ \begin{proof}
+Let $X, Y, Z \in \Gamma \left( TM \right)$. A straightforward computation yields the well-known relation:
+\begin{equation*}
+\left(\nabla_{Z} g\right)(X,Y) = -g \left( X, D(Y,Z) \right).
+\end{equation*}
+Then, using Proposition \ref{prop:nabla_g_tilde1}, it follows that
+\begin{equation*}
+-g\left(X, D(Z,Y)\right) = - g\left(X, \varphi \left( \nabla_{Z} \varphi \right)Y\right) 
++ \left(\nabla_{Z} \eta \right)(X)\eta(Y) + \left(\nabla_{Z} \eta \right)(Y)\eta(X) = - g\left(X, \varphi \left( \nabla_{Z} \varphi \right)Y\right).
+\end{equation*}
+This completes the proof.
+ \end{proof}
+
+Let $\nabla^{g}$ be the Levi-Civita connection associated to $g$. It is well-known that $\nabla^{g} $ satisfies (\ref{connectionsduales}). Thus, by Proposition \ref{prop:nabla_phi_diff1}, we get
+\begin{equation*}
+\left(\nabla_{X}^{g} \varphi \right)Y =
+\frac{1}{2} \left( D\left(X, \varphi Y\right) + \varphi D\left(X,Y \right)\right).
+\end{equation*}
+For a nearly Sasakian manifold, we thus have
+\begin{equation}\label{eq:gauge_nearly_sasakian1}
+\frac{1}{2} \left( 
+D\left( X, \varphi X\right) + \varphi D \left( X,X\right) \right) = 
+g\left(X,X \right) \xi - \eta(X) X.
+\end{equation}
+Taking $X = \xi$ in equation (\ref{eq:gauge_nearly_sasakian1}) yields $\varphi D \left( \xi, \xi \right) = 0$, hence $D\left(\xi, \xi \right) = \lambda \xi$.
+
+\begin{proposition}\label{prop:torsion_nijenhuis}
+For all vector fields $X, Y \in \Gamma(TM)$, the following identity holds:
+\begin{equation*}
+\varphi D \left( Y, \varphi X \right)-\varphi D\left( X, \varphi Y \right)
+= T^{\nabla^{\ast}}(\varphi X, \varphi Y) - HT^{\nabla}(X,Y) + N_{\varphi}(X,Y),
+\end{equation*}
+where $T^{\nabla}$ (resp. $T^{\nabla^{\ast}}$) denotes the torsion tensor of $\nabla$ (resp. $\nabla^{\ast}$), and $N_{\varphi}$ is the Nijenhuis tensor associated with $\varphi$.
+\end{proposition}
+
+\begin{proof}
+Let $X, Y \in \Gamma(TM)$. By definition of the torsion tensor of $\nabla^{\ast}$, we have
+\begin{equation*}
+\begin{split}
+T^{\nabla^{\ast}}\left(\varphi X, \varphi Y\right)
+    &= \nabla^{\ast}_{\varphi X}\varphi Y - \nabla^{\ast}_{\varphi Y}\varphi X - \left[ \varphi X, \varphi Y \right] \\
+    &= \varphi \left( \nabla_{\varphi X} Y - \nabla_{\varphi Y} X \right) - \left[ \varphi X, \varphi Y \right] \\
+    &= \varphi \left(\nabla_{Y} \varphi X + \left[ \varphi X, Y \right]
+    - \nabla_{X} \varphi Y - \left[\varphi Y, X \right]\right)
+    - \left[ \varphi X, \varphi Y \right].
+\end{split}
+\end{equation*}
+
+Introducing the difference tensor $D$, we can apply once again the gauge equation to obtain
+\begin{equation*}
+\begin{split}
+T^{\nabla^{\ast}}\left(\varphi X, \varphi Y\right)
+        &= \varphi \Bigl(\nabla^{\ast}_{Y} \varphi X + D \left(Y, \varphi X \right)
+        + \left[ \varphi X, Y \right]
+        - \nabla^{\ast}_{X} \varphi Y - D\left( X, \varphi Y \right)
+        - \left[\varphi Y, X \right]\Bigr)
+        - \left[ \varphi X, \varphi Y \right] \\
+        &= \varphi \Bigl(\varphi \nabla_{Y} X + D \left(Y, \varphi X \right)
+        + \left[ \varphi X, Y \right]
+        - \varphi \nabla_{X} Y - D\left( X, \varphi Y \right)
+        - \left[\varphi Y, X \right]\Bigr)
+        - \left[ \varphi X, \varphi Y \right] \\
+        &= \varphi \Bigl(-\varphi [X,Y] - \varphi T^{\nabla}(X,Y)
+        + D \left(Y, \varphi X \right)
+        + \left[ \varphi X, Y \right]
+        - D\left( X, \varphi Y \right)
+        - \left[\varphi Y, X \right]\Bigr)
+        - \left[ \varphi X, \varphi Y \right] \\
+        &= -\varphi^{2} [X,Y] - \varphi^{2} T^{\nabla}(X,Y)
+        + \varphi [Y, \varphi X] - \varphi [X, \varphi Y]
+        - \left[ \varphi X, \varphi Y \right]
+        - \varphi D\left( X, \varphi Y \right)
+        + \varphi D \left(Y, \varphi X \right) \\
+        &= -N_{\varphi}(X,Y) - \varphi^{2} T^{\nabla}(X,Y)
+        - \varphi D\left( X, \varphi Y \right)
+        + \varphi D \left(Y, \varphi X \right).
+\end{split}
+\end{equation*}
+This completes the proof.
+\end{proof}
+
+\begin{remark}
+If the torsion $T^{\nabla^{\ast}}$ vanishes on $\ker \eta$, then
+\begin{equation*}
+\varphi D\left( X, \varphi Y \right) - \varphi  D \left(Y, \varphi X \right) - \varphi^{2} T^{\nabla}(X,Y)= N_{\varphi}(X,Y).
+\end{equation*}
+\end{remark}
+
+
+
